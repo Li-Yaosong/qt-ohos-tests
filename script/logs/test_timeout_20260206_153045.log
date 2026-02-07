@@ -1,0 +1,107 @@
+√ [2026-02-06 15:31:18] arm64-v8a - tests/qtbase/lancelot/libtst_lancelot.so
+- [2026-02-06 15:31:33] arm64-v8a - tests/qtbase/networkselftest/libtst_networkselftest.so
+√ [2026-02-06 15:31:46] arm64-v8a - tests/qtbase/qabstractbutton/libtst_qabstractbutton.so 10970 ms
+- [2026-02-06 15:31:57] arm64-v8a - tests/qtbase/qabstractnetworkcache/libtst_qabstractnetworkcache.so 
+√ [2026-02-06 15:32:06] arm64-v8a - tests/qtbase/qabstractprintdialog/libtst_qabstractprintdialog.so
+√ [2026-02-06 15:32:20] arm64-v8a - tests/qtbase/qabstractsocket/libtst_qabstractsocket.so
+√ [2026-02-06 15:33:01] arm64-v8a - tests/qtbase/qcalendar/libtst_qcalendar.so 68113 ms
+√ [2026-02-06 15:33:35] arm64-v8a - tests/qtbase/qcommandlinkbutton/libtst_qcommandlinkbutton.so
+√ [2026-02-06 15:33:49] arm64-v8a - tests/qtbase/qcryptographichash/libtst_qcryptographichash.so 61491 ms
+. [2026-02-06 15:34:14] arm64-v8a - tests/qtbase/qdatetimeedit/libtst_qdatetimeedit.so 131942 ms
+√ [2026-02-06 15:34:29] arm64-v8a - tests/qtbase/qdebug/libtst_qdebug.so
+√ [2026-02-06 15:34:49] arm64-v8a - tests/qtbase/qdnslookup/libtst_qdnslookup.so 73588 ms
+√ [2026-02-06 15:34:58] arm64-v8a - tests/qtbase/qdnslookup_appless/libtst_qdnslookup_appless.so 27511 ms
+√ [2026-02-06 15:35:09] arm64-v8a - tests/qtbase/qdom/libtst_qdom.so
+√ [2026-02-06 15:35:18] arm64-v8a - tests/qtbase/qdoublespinbox/libtst_qdoublespinbox.so 91165 ms
+√ [2026-02-06 15:35:36] arm64-v8a - tests/qtbase/qeventloop/libtst_qeventloop.so 6879 ms
+[2026-02-06 15:35:46] arm64-v8a - tests/qtbase/qfile/libtst_qfile.so
+[2026-02-06 15:35:59] arm64-v8a - tests/qtbase/qfiledialog2/libtst_qfiledialog2.so
+[2026-02-06 15:36:21] arm64-v8a - tests/qtbase/qfocusevent/libtst_qfocusevent.so
+[2026-02-06 15:36:56] arm64-v8a - tests/qtbase/qfuturewatcher/libtst_qfuturewatcher.so
+[2026-02-06 15:37:08] arm64-v8a - tests/qtbase/qgl/libtst_qgl.so
+[2026-02-06 15:37:17] arm64-v8a - tests/qtbase/qglbuffer/libtst_qglbuffer.so
+[2026-02-06 15:37:26] arm64-v8a - tests/qtbase/qglfunctions/libtst_qglfunctions.so
+[2026-02-06 15:37:38] arm64-v8a - tests/qtbase/qglthreads/libtst_qglthreads.so
+[2026-02-06 15:38:09] arm64-v8a - tests/qtbase/qguieventloop/libtst_qguieventloop.so
+[2026-02-06 15:38:19] arm64-v8a - tests/qtbase/qguitimer/libtst_qguitimer.so
+[2026-02-06 15:38:32] arm64-v8a - tests/qtbase/qheaderview/libtst_qheaderview.so
+[2026-02-06 15:38:44] arm64-v8a - tests/qtbase/qhostaddress/libtst_qhostaddress.so
+[2026-02-06 15:39:03] arm64-v8a - tests/qtbase/qimagereader/libtst_qimagereader.so
+[2026-02-06 15:39:21] arm64-v8a - tests/qtbase/qiodevice/libtst_qiodevice.so
+[2026-02-06 15:39:33] arm64-v8a - tests/qtbase/qitemmodel/libtst_qitemmodel.so
+[2026-02-06 15:40:07] arm64-v8a - tests/qtbase/qlockfile/libtst_qlockfile.so
+[2026-02-06 15:40:27] arm64-v8a - tests/qtbase/qmdiarea/libtst_qmdiarea.so
+[2026-02-06 15:41:01] arm64-v8a - tests/qtbase/qmutex/libtst_qmutex.so
+[2026-02-06 15:41:11] arm64-v8a - tests/qtbase/qnetworkaccessmanager/libtst_qnetworkaccessmanager.so
+[2026-02-06 15:41:20] arm64-v8a - tests/qtbase/qnetworkaccessmanager_and_qprogressdialog/libtst_qnetworkaccessmanager_and_qprogressdialog.so
+[2026-02-06 15:41:29] arm64-v8a - tests/qtbase/qnetworkaddressentry/libtst_qnetworkaddressentry.so
+[2026-02-06 15:41:38] arm64-v8a - tests/qtbase/qnetworkcachemetadata/libtst_qnetworkcachemetadata.so
+[2026-02-06 15:41:47] arm64-v8a - tests/qtbase/qnetworkconfiguration/libtst_qnetworkconfiguration.so
+[2026-02-06 15:41:56] arm64-v8a - tests/qtbase/qnetworkconfigurationmanager/libtst_qnetworkconfigurationmanager.so
+[2026-02-06 15:42:05] arm64-v8a - tests/qtbase/qnetworkconfigurationmanagerqappless/libtst_qnetworkconfigurationmanagerqappless.so
+[2026-02-06 15:42:14] arm64-v8a - tests/qtbase/qnetworkcookie/libtst_qnetworkcookie.so
+[2026-02-06 15:42:23] arm64-v8a - tests/qtbase/qnetworkcookiejar/libtst_qnetworkcookiejar.so
+[2026-02-06 15:42:32] arm64-v8a - tests/qtbase/qnetworkdatagram/libtst_qnetworkdatagram.so
+[2026-02-06 15:42:41] arm64-v8a - tests/qtbase/qnetworkdiskcache/libtst_qnetworkdiskcache.so
+[2026-02-06 15:42:50] arm64-v8a - tests/qtbase/qnetworkinterface/libtst_qnetworkinterface.so
+[2026-02-06 15:42:59] arm64-v8a - tests/qtbase/qnetworkproxy/libtst_qnetworkproxy.so
+[2026-02-06 15:43:09] arm64-v8a - tests/qtbase/qnetworkproxyfactory/libtst_qnetworkproxyfactory.so
+[2026-02-06 15:43:18] arm64-v8a - tests/qtbase/qnetworkrequest/libtst_qnetworkrequest.so
+[2026-02-06 15:43:29] arm64-v8a - tests/qtbase/qobject/libtst_qobject.so
+[2026-02-06 15:43:57] arm64-v8a - tests/qtbase/qpassworddigestor/libtst_qpassworddigestor.so
+[2026-02-06 15:44:28] arm64-v8a - tests/qtbase/qprintdevice/libtst_qprintdevice.so
+[2026-02-06 15:44:37] arm64-v8a - tests/qtbase/qprinter/libtst_qprinter.so
+[2026-02-06 15:44:46] arm64-v8a - tests/qtbase/qprinterinfo/libtst_qprinterinfo.so
+[2026-02-06 15:45:03] arm64-v8a - tests/qtbase/qpushbutton/libtst_qpushbutton.so
+[2026-02-06 15:45:25] arm64-v8a - tests/qtbase/qreadwritelock/libtst_qreadwritelock.so
+[2026-02-06 15:45:42] arm64-v8a - tests/qtbase/qregularexpression/libtst_qregularexpression.so
+[2026-02-06 15:46:08] arm64-v8a - tests/qtbase/qsemaphore/libtst_qsemaphore.so
+[2026-02-06 15:46:29] arm64-v8a - tests/qtbase/qsettings/libtst_qsettings.so
+[2026-02-06 15:47:14] arm64-v8a - tests/qtbase/qsql/libtst_qsql.so
+[2026-02-06 15:47:23] arm64-v8a - tests/qtbase/qsqldatabase/libtst_qsqldatabase.so
+[2026-02-06 15:47:32] arm64-v8a - tests/qtbase/qsqldriver/libtst_qsqldriver.so
+[2026-02-06 15:47:41] arm64-v8a - tests/qtbase/qsqlerror/libtst_qsqlerror.so
+[2026-02-06 15:47:50] arm64-v8a - tests/qtbase/qsqlfield/libtst_qsqlfield.so
+[2026-02-06 15:47:59] arm64-v8a - tests/qtbase/qsqlquery/libtst_qsqlquery.so
+[2026-02-06 15:48:08] arm64-v8a - tests/qtbase/qsqlquerymodel/libtst_qsqlquerymodel.so
+[2026-02-06 15:48:17] arm64-v8a - tests/qtbase/qsqlrecord/libtst_qsqlrecord.so
+[2026-02-06 15:48:27] arm64-v8a - tests/qtbase/qsqlrelationaldelegate/libtst_qsqlrelationaldelegate.so
+[2026-02-06 15:48:36] arm64-v8a - tests/qtbase/qsqlrelationaltablemodel/libtst_qsqlrelationaltablemodel.so
+[2026-02-06 15:48:45] arm64-v8a - tests/qtbase/qsqlresult/libtst_qsqlresult.so
+[2026-02-06 15:48:54] arm64-v8a - tests/qtbase/qsqltablemodel/libtst_qsqltablemodel.so
+[2026-02-06 15:49:03] arm64-v8a - tests/qtbase/qsqlthread/libtst_qsqlthread.so
+[2026-02-06 15:49:12] arm64-v8a - tests/qtbase/qsslcertificate/libtst_qsslcertificate.so
+[2026-02-06 15:49:21] arm64-v8a - tests/qtbase/qsslcipher/libtst_qsslcipher.so
+[2026-02-06 15:49:30] arm64-v8a - tests/qtbase/qsslellipticcurve/libtst_qsslellipticcurve.so
+[2026-02-06 15:49:39] arm64-v8a - tests/qtbase/qsslerror/libtst_qsslerror.so
+[2026-02-06 15:49:48] arm64-v8a - tests/qtbase/qsslkey/libtst_qsslkey.so
+[2026-02-06 15:50:05] arm64-v8a - tests/qtbase/qstatemachine/libtst_qstatemachine.so
+[2026-02-06 15:50:57] arm64-v8a - tests/qtbase/qtconcurrentfilter/libtst_qtconcurrentfilter.so
+[2026-02-06 15:51:06] arm64-v8a - tests/qtbase/qtconcurrentiteratekernel/libtst_qtconcurrentiteratekernel.so
+[2026-02-06 15:51:15] arm64-v8a - tests/qtbase/qtconcurrentmap/libtst_qtconcurrentmap.so
+[2026-02-06 15:51:24] arm64-v8a - tests/qtbase/qtconcurrentmedian/libtst_qtconcurrentmedian.so
+[2026-02-06 15:51:33] arm64-v8a - tests/qtbase/qtconcurrentrun/libtst_qtconcurrentrun.so
+[2026-02-06 15:51:42] arm64-v8a - tests/qtbase/qtconcurrentthreadengine/libtst_qtconcurrentthreadengine.so
+[2026-02-06 15:52:02] arm64-v8a - tests/qtbase/qtextdocument/libtst_qtextdocument.so
+[2026-02-06 15:52:15] arm64-v8a - tests/qtbase/qtextlist/libtst_qtextlist.so
+[2026-02-06 15:52:27] arm64-v8a - tests/qtbase/qtextscriptengine/libtst_qtextscriptengine.so
+[2026-02-06 15:52:41] arm64-v8a - tests/qtbase/qthreadpool/libtst_qthreadpool.so
+[2026-02-06 15:52:52] arm64-v8a - tests/qtbase/qtimeline/libtst_qtimeline.so
+[2026-02-06 15:53:01] arm64-v8a - tests/qtbase/qtimer/libtst_qtimer.so
+[2026-02-06 15:53:25] arm64-v8a - tests/qtbase/qtreewidget/libtst_qtreewidget.so
+[2026-02-06 15:53:41] arm64-v8a - tests/qtbase/qurl/libtst_qurl.so
+[2026-02-06 15:54:11] arm64-v8a - tests/qtbase/qwaitcondition/libtst_qwaitcondition.so
+[2026-02-06 15:54:33] arm64-v8a - tests/qtbase/qxml/libtst_qxml.so
+[2026-02-06 15:54:42] arm64-v8a - tests/qtbase/qxmlinputsource/libtst_qxmlinputsource.so
+[2026-02-06 15:54:51] arm64-v8a - tests/qtbase/qxmlsimplereader/libtst_qxmlsimplereader.so
+[2026-02-06 15:55:00] arm64-v8a - tests/qtbase/qxmlstream/libtst_qxmlstream.so
+[2026-02-06 15:55:14] arm64-v8a - tests/qtbase/spdy/libtst_spdy.so
+[2026-02-06 15:55:31] arm64-v8a - tests/qtbase/test/libtst_qlocalsocket.so
+[2026-02-06 15:55:41] arm64-v8a - tests/qtbase/test/libtst_qnetworkreply.so
+[2026-02-06 15:55:50] arm64-v8a - tests/qtbase/test/libtst_qnetworksession.so
+[2026-02-06 15:55:59] arm64-v8a - tests/qtbase/test/libtst_qprocess.so
+[2026-02-06 15:56:08] arm64-v8a - tests/qtbase/test/libtst_qtcpserver.so
+[2026-02-06 15:56:17] arm64-v8a - tests/qtbase/test/libtst_qtextstream.so
+[2026-02-06 15:56:27] arm64-v8a - tests/qtbase/test/libtst_qudpsocket.so
+[2026-02-06 15:56:38] arm64-v8a - tests/qtbase/test/libtst_selftests.so
+[2026-02-06 15:56:51] arm64-v8a - tests/qtbase/tst_qpluginloader/bin/libtst_qpluginloaderlib.so

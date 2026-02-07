@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "D:/Qt/qt_test.p12",
+          "storePassword": "0000001A63DB9298BDDD385FAD3C3CA0287B2BE65CEDB710C46A1FFE8EA965A41A57514A352EDA73D228",
+          "keyAlias": "qt_test",
+          "keyPassword": "0000001AA2543ECB7CC6CD4AB0B72E3D17FDD4599C6ADFFD01A11C7AE4C0ACDFFE73F8AAF47D52306E69",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/Qt/qt_testDebug.p7b",
+          "certpath": "D:/Qt/qt_test.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.0(20)",
+        "compatibleSdkVersion": "5.0.5(17)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "libplugins_platforms_qopenharmony.so",
+  "types": "./Index.d.ts",
+  "version": "5.15.17",
+  "description": "Qt platform plugin library providing OpenHarmony platform integration.",
+}

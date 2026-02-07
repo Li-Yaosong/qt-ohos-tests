@@ -1,0 +1,5 @@
+{
+  "libplugins_platforms_qopenharmony.so": {
+    "source": "src/mock/Libplugins_platforms_qopenharmony.ets"
+  }
+}

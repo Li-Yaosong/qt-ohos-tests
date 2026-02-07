@@ -1,0 +1,159 @@
+[2026-02-06 15:31:50] arm64-v8a - tests/qtbase/qabstractitemview/libtst_qabstractitemview.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153146
+--------------------------------------------------------------------------------
+[2026-02-06 15:32:10] arm64-v8a - tests/qtbase/qabstractscrollarea/libtst_qabstractscrollarea.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153207
+--------------------------------------------------------------------------------
+[2026-02-06 15:32:12] arm64-v8a - tests/qtbase/qabstractslider/libtst_qabstractslider.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153208
+--------------------------------------------------------------------------------
+[2026-02-06 15:32:24] arm64-v8a - tests/qtbase/qaccessibility/libtst_qaccessibility.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153220
+--------------------------------------------------------------------------------
+[2026-02-06 15:32:25] arm64-v8a - tests/qtbase/qaction/libtst_qaction.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153222
+--------------------------------------------------------------------------------
+[2026-02-06 15:32:42] arm64-v8a - tests/qtbase/qboxlayout/libtst_qboxlayout.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153239
+--------------------------------------------------------------------------------
+[2026-02-06 15:32:46] arm64-v8a - tests/qtbase/qbuttongroup/libtst_qbuttongroup.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153243
+--------------------------------------------------------------------------------
+[2026-02-06 15:33:12] arm64-v8a - tests/qtbase/qchar/libtst_qchar.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153309
+--------------------------------------------------------------------------------
+[2026-02-06 15:33:38] arm64-v8a - tests/qtbase/qcompleter/libtst_qcompleter.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153334
+--------------------------------------------------------------------------------
+[2026-02-06 15:34:33] arm64-v8a - tests/qtbase/qdesktopwidget/libtst_qdesktopwidget.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153430
+--------------------------------------------------------------------------------
+[2026-02-06 15:34:35] arm64-v8a - tests/qtbase/qdial/libtst_qdial.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153431
+--------------------------------------------------------------------------------
+[2026-02-06 15:34:36] arm64-v8a - tests/qtbase/qdialog/libtst_qdialog.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153433
+--------------------------------------------------------------------------------
+[2026-02-06 15:34:38] arm64-v8a - tests/qtbase/qdialogbuttonbox/libtst_qdialogbuttonbox.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153434
+--------------------------------------------------------------------------------
+[2026-02-06 15:35:26] arm64-v8a - tests/qtbase/qerrormessage/libtst_qerrormessage.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153522
+--------------------------------------------------------------------------------
+[2026-02-06 15:36:38] arm64-v8a - tests/qtbase/qformlayout/libtst_qformlayout.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153635
+--------------------------------------------------------------------------------
+[2026-02-06 15:36:59] arm64-v8a - tests/qtbase/qgesturerecognizer/libtst_qgesturerecognizer.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153655
+--------------------------------------------------------------------------------
+[2026-02-06 15:37:42] arm64-v8a - tests/qtbase/qgraphicseffect/libtst_qgraphicseffect.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153738
+--------------------------------------------------------------------------------
+[2026-02-06 15:37:45] arm64-v8a - tests/qtbase/qgraphicsgridlayout/libtst_qgraphicsgridlayout.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153741
+--------------------------------------------------------------------------------
+[2026-02-06 15:37:47] arm64-v8a - tests/qtbase/qgraphicslayout/libtst_qgraphicslayout.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153744
+--------------------------------------------------------------------------------
+[2026-02-06 15:37:50] arm64-v8a - tests/qtbase/qgraphicslinearlayout/libtst_qgraphicslinearlayout.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153747
+--------------------------------------------------------------------------------
+[2026-02-06 15:37:57] arm64-v8a - tests/qtbase/qgraphicsview/libtst_qgraphicsview.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153754
+--------------------------------------------------------------------------------
+[2026-02-06 15:37:58] arm64-v8a - tests/qtbase/qgridlayout/libtst_qgridlayout.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153755
+--------------------------------------------------------------------------------
+[2026-02-06 15:39:12] arm64-v8a - tests/qtbase/qinputmethod/libtst_qinputmethod.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153909
+--------------------------------------------------------------------------------
+[2026-02-06 15:39:24] arm64-v8a - tests/qtbase/qitemdelegate/libtst_qitemdelegate.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153921
+--------------------------------------------------------------------------------
+[2026-02-06 15:39:39] arm64-v8a - tests/qtbase/qkeyevent/libtst_qkeyevent.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153935
+--------------------------------------------------------------------------------
+[2026-02-06 15:39:47] arm64-v8a - tests/qtbase/qlabel/libtst_qlabel.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153944
+--------------------------------------------------------------------------------
+[2026-02-06 15:39:58] arm64-v8a - tests/qtbase/qlistview/libtst_qlistview.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206153955
+--------------------------------------------------------------------------------
+[2026-02-06 15:40:34] arm64-v8a - tests/qtbase/qmenubar/libtst_qmenubar.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154029
+--------------------------------------------------------------------------------
+[2026-02-06 15:40:37] arm64-v8a - tests/qtbase/qmessagebox/libtst_qmessagebox.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154034
+--------------------------------------------------------------------------------
+[2026-02-06 15:40:45] arm64-v8a - tests/qtbase/qmetatype/libtst_qmetatype.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154042
+--------------------------------------------------------------------------------
+[2026-02-06 15:43:34] arm64-v8a - tests/qtbase/qopengl/libtst_qopengl.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154330
+--------------------------------------------------------------------------------
+[2026-02-06 15:43:36] arm64-v8a - tests/qtbase/qopenglwidget/libtst_qopenglwidget.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154333
+--------------------------------------------------------------------------------
+[2026-02-06 15:44:11] arm64-v8a - tests/qtbase/qpixmap/libtst_qpixmap.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154408
+--------------------------------------------------------------------------------
+[2026-02-06 15:44:52] arm64-v8a - tests/qtbase/qprogressbar/libtst_qprogressbar.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154448
+--------------------------------------------------------------------------------
+[2026-02-06 15:45:58] arm64-v8a - tests/qtbase/qscrollarea/libtst_qscrollarea.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154554
+--------------------------------------------------------------------------------
+[2026-02-06 15:45:59] arm64-v8a - tests/qtbase/qscrollbar/libtst_qscrollbar.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154556
+--------------------------------------------------------------------------------
+[2026-02-06 15:46:01] arm64-v8a - tests/qtbase/qscroller/libtst_qscroller.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154558
+--------------------------------------------------------------------------------
+[2026-02-06 15:46:42] arm64-v8a - tests/qtbase/qshortcut/libtst_qshortcut.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154639
+--------------------------------------------------------------------------------
+[2026-02-06 15:46:55] arm64-v8a - tests/qtbase/qsizegrip/libtst_qsizegrip.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154651
+--------------------------------------------------------------------------------
+[2026-02-06 15:47:05] arm64-v8a - tests/qtbase/qspinbox/libtst_qspinbox.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154702
+--------------------------------------------------------------------------------
+[2026-02-06 15:47:07] arm64-v8a - tests/qtbase/qsplitter/libtst_qsplitter.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154703
+--------------------------------------------------------------------------------
+[2026-02-06 15:49:50] arm64-v8a - tests/qtbase/qstackedlayout/libtst_qstackedlayout.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154947
+--------------------------------------------------------------------------------
+[2026-02-06 15:49:52] arm64-v8a - tests/qtbase/qstackedwidget/libtst_qstackedwidget.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154948
+--------------------------------------------------------------------------------
+[2026-02-06 15:49:56] arm64-v8a - tests/qtbase/qstandardpaths/libtst_qstandardpaths.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206154952
+--------------------------------------------------------------------------------
+[2026-02-06 15:50:11] arm64-v8a - tests/qtbase/qstatusbar/libtst_qstatusbar.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206155006
+--------------------------------------------------------------------------------
+[2026-02-06 15:50:43] arm64-v8a - tests/qtbase/qtabbar/libtst_qtabbar.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206155040
+--------------------------------------------------------------------------------
+[2026-02-06 15:50:45] arm64-v8a - tests/qtbase/qtableview/libtst_qtableview.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206155041
+--------------------------------------------------------------------------------
+[2026-02-06 15:52:32] arm64-v8a - tests/qtbase/qthread/libtst_qthread.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206155229
+--------------------------------------------------------------------------------
+[2026-02-06 15:53:12] arm64-v8a - tests/qtbase/qtouchevent/libtst_qtouchevent.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206155309
+--------------------------------------------------------------------------------
+[2026-02-06 15:54:13] arm64-v8a - tests/qtbase/qwidget/libtst_qwidget.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206155410
+--------------------------------------------------------------------------------
+[2026-02-06 15:54:15] arm64-v8a - tests/qtbase/qwidgetaction/libtst_qwidgetaction.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206155411
+--------------------------------------------------------------------------------
+[2026-02-06 15:54:19] arm64-v8a - tests/qtbase/qwidget_window/libtst_qwidget_window.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206155416
+--------------------------------------------------------------------------------
+[2026-02-06 15:54:22] arm64-v8a - tests/qtbase/qwindowcontainer/libtst_qwindowcontainer.so
+崩溃信息: cppcrash-com.qtsig.qtest-20020154-20260206155418
+--------------------------------------------------------------------------------

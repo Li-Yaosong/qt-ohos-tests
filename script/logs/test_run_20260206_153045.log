@@ -1,0 +1,4574 @@
+测试运行日志
+开始时间: 2026-02-06 15:30:45
+HAP文件: entry-default-signed.hap
+包名: com.qtsig.qtest
+超时设置: 5秒
+================================================================================
+
+
+开始运行测试...
+过滤模块: qtbase
+将运行 476 个测试
+
+============================================================
+进度: 1/476
+
+运行测试: libtst_qatomicinteger_char.so (arm64-v8a)
+路径: tests/qtbase/char/libtst_qatomicinteger_char.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 2/476
+
+运行测试: libtst_qatomicinteger_char16_t.so (arm64-v8a)
+路径: tests/qtbase/char16_t/libtst_qatomicinteger_char16_t.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 3/476
+
+运行测试: libtst_qatomicinteger_char32_t.so (arm64-v8a)
+路径: tests/qtbase/char32_t/libtst_qatomicinteger_char32_t.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 4/476
+
+运行测试: libtst_collections.so (arm64-v8a)
+路径: tests/qtbase/collections/libtst_collections.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 5/476
+
+运行测试: libtst_containerapisymmetry.so (arm64-v8a)
+路径: tests/qtbase/containerapisymmetry/libtst_containerapisymmetry.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 6/476
+
+运行测试: libtst_gestures.so (arm64-v8a)
+路径: tests/qtbase/gestures/libtst_gestures.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 7/476
+
+运行测试: libtst_initmain.so (arm64-v8a)
+路径: tests/qtbase/initmain/libtst_initmain.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 8/476
+
+运行测试: libtst_qatomicinteger_int.so (arm64-v8a)
+路径: tests/qtbase/int/libtst_qatomicinteger_int.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 9/476
+
+运行测试: libtst_json.so (arm64-v8a)
+路径: tests/qtbase/json/libtst_json.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 10/476
+
+运行测试: libtst_lancelot.so (arm64-v8a)
+路径: tests/qtbase/lancelot/libtst_lancelot.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 11/476
+
+运行测试: libtst_languagechange.so (arm64-v8a)
+路径: tests/qtbase/languagechange/libtst_languagechange.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 12/476
+
+运行测试: libtst_largefile.so (arm64-v8a)
+路径: tests/qtbase/largefile/libtst_largefile.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 13/476
+
+运行测试: libtst_qatomicinteger_long.so (arm64-v8a)
+路径: tests/qtbase/long/libtst_qatomicinteger_long.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 14/476
+
+运行测试: libtst_networkselftest.so (arm64-v8a)
+路径: tests/qtbase/networkselftest/libtst_networkselftest.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 15/476
+
+运行测试: libtst_qabstractanimation.so (arm64-v8a)
+路径: tests/qtbase/qabstractanimation/libtst_qabstractanimation.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 16/476
+
+运行测试: libtst_qabstractbutton.so (arm64-v8a)
+路径: tests/qtbase/qabstractbutton/libtst_qabstractbutton.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 17/476
+
+运行测试: libtst_qabstractitemmodel.so (arm64-v8a)
+路径: tests/qtbase/qabstractitemmodel/libtst_qabstractitemmodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 18/476
+
+运行测试: libtst_qabstractitemview.so (arm64-v8a)
+路径: tests/qtbase/qabstractitemview/libtst_qabstractitemview.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153146
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153146
+
+============================================================
+进度: 19/476
+
+运行测试: libtst_qabstractnetworkcache.so (arm64-v8a)
+路径: tests/qtbase/qabstractnetworkcache/libtst_qabstractnetworkcache.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 20/476
+
+运行测试: libtst_qabstractprintdialog.so (arm64-v8a)
+路径: tests/qtbase/qabstractprintdialog/libtst_qabstractprintdialog.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 21/476
+
+运行测试: libtst_qabstractproxymodel.so (arm64-v8a)
+路径: tests/qtbase/qabstractproxymodel/libtst_qabstractproxymodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 22/476
+
+运行测试: libtst_qabstractscrollarea.so (arm64-v8a)
+路径: tests/qtbase/qabstractscrollarea/libtst_qabstractscrollarea.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153207
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153207
+
+============================================================
+进度: 23/476
+
+运行测试: libtst_qabstractslider.so (arm64-v8a)
+路径: tests/qtbase/qabstractslider/libtst_qabstractslider.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153208
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153208
+
+============================================================
+进度: 24/476
+
+运行测试: libtst_qabstractsocket.so (arm64-v8a)
+路径: tests/qtbase/qabstractsocket/libtst_qabstractsocket.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 25/476
+
+运行测试: libtst_qabstracttextdocumentlayout.so (arm64-v8a)
+路径: tests/qtbase/qabstracttextdocumentlayout/libtst_qabstracttextdocumentlayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 26/476
+
+运行测试: libtst_qaccessibility.so (arm64-v8a)
+路径: tests/qtbase/qaccessibility/libtst_qaccessibility.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153220
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153220
+
+============================================================
+进度: 27/476
+
+运行测试: libtst_qaction.so (arm64-v8a)
+路径: tests/qtbase/qaction/libtst_qaction.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153222
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153222
+
+============================================================
+进度: 28/476
+
+运行测试: libtst_qactiongroup.so (arm64-v8a)
+路径: tests/qtbase/qactiongroup/libtst_qactiongroup.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 29/476
+
+运行测试: libtst_qaddpostroutine.so (arm64-v8a)
+路径: tests/qtbase/qaddpostroutine/libtst_qaddpostroutine.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 30/476
+
+运行测试: libtst_qalgorithms.so (arm64-v8a)
+路径: tests/qtbase/qalgorithms/libtst_qalgorithms.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 31/476
+
+运行测试: libtst_qanimationgroup.so (arm64-v8a)
+路径: tests/qtbase/qanimationgroup/libtst_qanimationgroup.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 32/476
+
+运行测试: libtst_qarraydata.so (arm64-v8a)
+路径: tests/qtbase/qarraydata/libtst_qarraydata.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 33/476
+
+运行测试: libtst_qarraydata_strictiterators.so (arm64-v8a)
+路径: tests/qtbase/qarraydata_strictiterators/libtst_qarraydata_strictiterators.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 34/476
+
+运行测试: libtst_qatomicint.so (arm64-v8a)
+路径: tests/qtbase/qatomicint/libtst_qatomicint.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 35/476
+
+运行测试: libtst_qatomicpointer.so (arm64-v8a)
+路径: tests/qtbase/qatomicpointer/libtst_qatomicpointer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 36/476
+
+运行测试: libtst_qbackingstore.so (arm64-v8a)
+路径: tests/qtbase/qbackingstore/libtst_qbackingstore.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 37/476
+
+运行测试: libtst_qbitarray.so (arm64-v8a)
+路径: tests/qtbase/qbitarray/libtst_qbitarray.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 38/476
+
+运行测试: libtst_qboxlayout.so (arm64-v8a)
+路径: tests/qtbase/qboxlayout/libtst_qboxlayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153239
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153239
+
+============================================================
+进度: 39/476
+
+运行测试: libtst_qbrush.so (arm64-v8a)
+路径: tests/qtbase/qbrush/libtst_qbrush.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 40/476
+
+运行测试: libtst_qbuffer.so (arm64-v8a)
+路径: tests/qtbase/qbuffer/libtst_qbuffer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 41/476
+
+运行测试: libtst_qbuttongroup.so (arm64-v8a)
+路径: tests/qtbase/qbuttongroup/libtst_qbuttongroup.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153243
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153243
+
+============================================================
+进度: 42/476
+
+运行测试: libtst_qbytearray.so (arm64-v8a)
+路径: tests/qtbase/qbytearray/libtst_qbytearray.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 43/476
+
+运行测试: libtst_qbytearraylist.so (arm64-v8a)
+路径: tests/qtbase/qbytearraylist/libtst_qbytearraylist.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 44/476
+
+运行测试: libtst_qbytearraymatcher.so (arm64-v8a)
+路径: tests/qtbase/qbytearraymatcher/libtst_qbytearraymatcher.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 45/476
+
+运行测试: libtst_qbytedatabuffer.so (arm64-v8a)
+路径: tests/qtbase/qbytedatabuffer/libtst_qbytedatabuffer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 46/476
+
+运行测试: libtst_qcache.so (arm64-v8a)
+路径: tests/qtbase/qcache/libtst_qcache.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 47/476
+
+运行测试: libtst_qcalendar.so (arm64-v8a)
+路径: tests/qtbase/qcalendar/libtst_qcalendar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 48/476
+
+运行测试: libtst_qcalendarwidget.so (arm64-v8a)
+路径: tests/qtbase/qcalendarwidget/libtst_qcalendarwidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 49/476
+
+运行测试: libtst_qcborstreamreader.so (arm64-v8a)
+路径: tests/qtbase/qcborstreamreader/libtst_qcborstreamreader.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 50/476
+
+运行测试: libtst_qcborstreamwriter.so (arm64-v8a)
+路径: tests/qtbase/qcborstreamwriter/libtst_qcborstreamwriter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 51/476
+
+运行测试: libtst_qcborvalue.so (arm64-v8a)
+路径: tests/qtbase/qcborvalue/libtst_qcborvalue.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 52/476
+
+运行测试: libtst_qcborvalue_json.so (arm64-v8a)
+路径: tests/qtbase/qcborvalue_json/libtst_qcborvalue_json.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 53/476
+
+运行测试: libtst_qchar.so (arm64-v8a)
+路径: tests/qtbase/qchar/libtst_qchar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153309
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153309
+
+============================================================
+进度: 54/476
+
+运行测试: libtst_qcheckbox.so (arm64-v8a)
+路径: tests/qtbase/qcheckbox/libtst_qcheckbox.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 55/476
+
+运行测试: libtst_qcollator.so (arm64-v8a)
+路径: tests/qtbase/qcollator/libtst_qcollator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 56/476
+
+运行测试: libtst_qcolor.so (arm64-v8a)
+路径: tests/qtbase/qcolor/libtst_qcolor.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 57/476
+
+运行测试: libtst_qcolordialog.so (arm64-v8a)
+路径: tests/qtbase/qcolordialog/libtst_qcolordialog.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 58/476
+
+运行测试: libtst_qcolorspace.so (arm64-v8a)
+路径: tests/qtbase/qcolorspace/libtst_qcolorspace.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 59/476
+
+运行测试: libtst_qcommandlineparser.so (arm64-v8a)
+路径: tests/qtbase/qcommandlineparser/libtst_qcommandlineparser.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 60/476
+
+运行测试: libtst_qcommandlinkbutton.so (arm64-v8a)
+路径: tests/qtbase/qcommandlinkbutton/libtst_qcommandlinkbutton.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 61/476
+
+运行测试: libtst_qcompleter.so (arm64-v8a)
+路径: tests/qtbase/qcompleter/libtst_qcompleter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153334
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153334
+
+============================================================
+进度: 62/476
+
+运行测试: libtst_qcomplextext.so (arm64-v8a)
+路径: tests/qtbase/qcomplextext/libtst_qcomplextext.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 63/476
+
+运行测试: libtst_qconcatenatetablesproxymodel.so (arm64-v8a)
+路径: tests/qtbase/qconcatenatetablesproxymodel/libtst_qconcatenatetablesproxymodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 64/476
+
+运行测试: libtst_qcontiguouscache.so (arm64-v8a)
+路径: tests/qtbase/qcontiguouscache/libtst_qcontiguouscache.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 65/476
+
+运行测试: libtst_qcryptographichash.so (arm64-v8a)
+路径: tests/qtbase/qcryptographichash/libtst_qcryptographichash.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 66/476
+
+运行测试: libtst_qcursor.so (arm64-v8a)
+路径: tests/qtbase/qcursor/libtst_qcursor.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 67/476
+
+运行测试: libtst_qdatastream.so (arm64-v8a)
+路径: tests/qtbase/qdatastream/libtst_qdatastream.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 68/476
+
+运行测试: libtst_qdatastream_core_pixmap.so (arm64-v8a)
+路径: tests/qtbase/qdatastream_core_pixmap/libtst_qdatastream_core_pixmap.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 69/476
+
+运行测试: libtst_qdataurl.so (arm64-v8a)
+路径: tests/qtbase/qdataurl/libtst_qdataurl.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 70/476
+
+运行测试: libtst_qdatawidgetmapper.so (arm64-v8a)
+路径: tests/qtbase/qdatawidgetmapper/libtst_qdatawidgetmapper.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 71/476
+
+运行测试: libtst_qdate.so (arm64-v8a)
+路径: tests/qtbase/qdate/libtst_qdate.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 72/476
+
+运行测试: libtst_qdatetime.so (arm64-v8a)
+路径: tests/qtbase/qdatetime/libtst_qdatetime.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 73/476
+
+运行测试: libtst_qdatetimeedit.so (arm64-v8a)
+路径: tests/qtbase/qdatetimeedit/libtst_qdatetimeedit.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 74/476
+
+运行测试: libtst_qdeadlinetimer.so (arm64-v8a)
+路径: tests/qtbase/qdeadlinetimer/libtst_qdeadlinetimer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 75/476
+
+运行测试: libtst_qdebug.so (arm64-v8a)
+路径: tests/qtbase/qdebug/libtst_qdebug.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 76/476
+
+运行测试: libtst_qdesktopservices.so (arm64-v8a)
+路径: tests/qtbase/qdesktopservices/libtst_qdesktopservices.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 77/476
+
+运行测试: libtst_qdesktopwidget.so (arm64-v8a)
+路径: tests/qtbase/qdesktopwidget/libtst_qdesktopwidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153430
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153430
+
+============================================================
+进度: 78/476
+
+运行测试: libtst_qdial.so (arm64-v8a)
+路径: tests/qtbase/qdial/libtst_qdial.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153431
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153431
+
+============================================================
+进度: 79/476
+
+运行测试: libtst_qdialog.so (arm64-v8a)
+路径: tests/qtbase/qdialog/libtst_qdialog.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153433
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153433
+
+============================================================
+进度: 80/476
+
+运行测试: libtst_qdialogbuttonbox.so (arm64-v8a)
+路径: tests/qtbase/qdialogbuttonbox/libtst_qdialogbuttonbox.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153434
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153434
+
+============================================================
+进度: 81/476
+
+运行测试: libtst_qdir.so (arm64-v8a)
+路径: tests/qtbase/qdir/libtst_qdir.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 82/476
+
+运行测试: libtst_qdiriterator.so (arm64-v8a)
+路径: tests/qtbase/qdiriterator/libtst_qdiriterator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 83/476
+
+运行测试: libtst_qdirmodel.so (arm64-v8a)
+路径: tests/qtbase/qdirmodel/libtst_qdirmodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 84/476
+
+运行测试: libtst_qdnslookup.so (arm64-v8a)
+路径: tests/qtbase/qdnslookup/libtst_qdnslookup.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 85/476
+
+运行测试: libtst_qdnslookup_appless.so (arm64-v8a)
+路径: tests/qtbase/qdnslookup_appless/libtst_qdnslookup_appless.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 86/476
+
+运行测试: libtst_qdockwidget.so (arm64-v8a)
+路径: tests/qtbase/qdockwidget/libtst_qdockwidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 87/476
+
+运行测试: libtst_qdom.so (arm64-v8a)
+路径: tests/qtbase/qdom/libtst_qdom.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 88/476
+
+运行测试: libtst_qdoublespinbox.so (arm64-v8a)
+路径: tests/qtbase/qdoublespinbox/libtst_qdoublespinbox.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 89/476
+
+运行测试: libtst_qdoublevalidator.so (arm64-v8a)
+路径: tests/qtbase/qdoublevalidator/libtst_qdoublevalidator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 90/476
+
+运行测试: libtst_qdrag.so (arm64-v8a)
+路径: tests/qtbase/qdrag/libtst_qdrag.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 91/476
+
+运行测试: libtst_qeasingcurve.so (arm64-v8a)
+路径: tests/qtbase/qeasingcurve/libtst_qeasingcurve.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 92/476
+
+运行测试: libtst_qelapsedtimer.so (arm64-v8a)
+路径: tests/qtbase/qelapsedtimer/libtst_qelapsedtimer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 93/476
+
+运行测试: libtst_qerrormessage.so (arm64-v8a)
+路径: tests/qtbase/qerrormessage/libtst_qerrormessage.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153522
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153522
+
+============================================================
+进度: 94/476
+
+运行测试: libtst_qevent.so (arm64-v8a)
+路径: tests/qtbase/qevent/libtst_qevent.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 95/476
+
+运行测试: libtst_qeventdispatcher.so (arm64-v8a)
+路径: tests/qtbase/qeventdispatcher/libtst_qeventdispatcher.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 96/476
+
+运行测试: libtst_qeventloop.so (arm64-v8a)
+路径: tests/qtbase/qeventloop/libtst_qeventloop.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 97/476
+
+运行测试: libtst_qexplicitlyshareddatapointer.so (arm64-v8a)
+路径: tests/qtbase/qexplicitlyshareddatapointer/libtst_qexplicitlyshareddatapointer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 98/476
+
+运行测试: libtst_qfile.so (arm64-v8a)
+路径: tests/qtbase/qfile/libtst_qfile.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 99/476
+
+运行测试: libtst_qfiledialog.so (arm64-v8a)
+路径: tests/qtbase/qfiledialog/libtst_qfiledialog.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 100/476
+
+运行测试: libtst_qfiledialog2.so (arm64-v8a)
+路径: tests/qtbase/qfiledialog2/libtst_qfiledialog2.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 101/476
+
+运行测试: libtst_qfileiconprovider.so (arm64-v8a)
+路径: tests/qtbase/qfileiconprovider/libtst_qfileiconprovider.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 102/476
+
+运行测试: libtst_qfileselectors.so (arm64-v8a)
+路径: tests/qtbase/qfileselector/libtst_qfileselectors.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 103/476
+
+运行测试: libtst_qfilesystementry.so (arm64-v8a)
+路径: tests/qtbase/qfilesystementry/libtst_qfilesystementry.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 104/476
+
+运行测试: libtst_qfilesystemmetadata.so (arm64-v8a)
+路径: tests/qtbase/qfilesystemmetadata/libtst_qfilesystemmetadata.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 105/476
+
+运行测试: libtst_qfilesystemmodel.so (arm64-v8a)
+路径: tests/qtbase/qfilesystemmodel/libtst_qfilesystemmodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 106/476
+
+运行测试: libtst_qfilesystemwatcher.so (arm64-v8a)
+路径: tests/qtbase/qfilesystemwatcher/libtst_qfilesystemwatcher.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 107/476
+
+运行测试: libtst_qflags.so (arm64-v8a)
+路径: tests/qtbase/qflags/libtst_qflags.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 108/476
+
+运行测试: libtst_qfloat16.so (arm64-v8a)
+路径: tests/qtbase/qfloat16/libtst_qfloat16.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 109/476
+
+运行测试: libtst_qfocusevent.so (arm64-v8a)
+路径: tests/qtbase/qfocusevent/libtst_qfocusevent.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 110/476
+
+运行测试: libtst_qfocusframe.so (arm64-v8a)
+路径: tests/qtbase/qfocusframe/libtst_qfocusframe.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 111/476
+
+运行测试: libtst_qfont.so (arm64-v8a)
+路径: tests/qtbase/qfont/libtst_qfont.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 112/476
+
+运行测试: libtst_qfontcombobox.so (arm64-v8a)
+路径: tests/qtbase/qfontcombobox/libtst_qfontcombobox.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 113/476
+
+运行测试: libtst_qfontdatabase.so (arm64-v8a)
+路径: tests/qtbase/qfontdatabase/libtst_qfontdatabase.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 114/476
+
+运行测试: libtst_qfontdialog.so (arm64-v8a)
+路径: tests/qtbase/qfontdialog/libtst_qfontdialog.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 115/476
+
+运行测试: libtst_qfontmetrics.so (arm64-v8a)
+路径: tests/qtbase/qfontmetrics/libtst_qfontmetrics.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 116/476
+
+运行测试: libtst_qformlayout.so (arm64-v8a)
+路径: tests/qtbase/qformlayout/libtst_qformlayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153635
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153635
+
+============================================================
+进度: 117/476
+
+运行测试: libtst_qframe.so (arm64-v8a)
+路径: tests/qtbase/qframe/libtst_qframe.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 118/476
+
+运行测试: libtst_qfreelist.so (arm64-v8a)
+路径: tests/qtbase/qfreelist/libtst_qfreelist.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 119/476
+
+运行测试: libtst_qfuture.so (arm64-v8a)
+路径: tests/qtbase/qfuture/libtst_qfuture.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 120/476
+
+运行测试: libtst_qfuturesynchronizer.so (arm64-v8a)
+路径: tests/qtbase/qfuturesynchronizer/libtst_qfuturesynchronizer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 121/476
+
+运行测试: libtst_qfuturewatcher.so (arm64-v8a)
+路径: tests/qtbase/qfuturewatcher/libtst_qfuturewatcher.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 122/476
+
+运行测试: libtst_qgesturerecognizer.so (arm64-v8a)
+路径: tests/qtbase/qgesturerecognizer/libtst_qgesturerecognizer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153655
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153655
+
+============================================================
+进度: 123/476
+
+运行测试: libtst_qgetputenv.so (arm64-v8a)
+路径: tests/qtbase/qgetputenv/libtst_qgetputenv.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 124/476
+
+运行测试: libtst_qgl.so (arm64-v8a)
+路径: tests/qtbase/qgl/libtst_qgl.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 125/476
+
+运行测试: libtst_qglbuffer.so (arm64-v8a)
+路径: tests/qtbase/qglbuffer/libtst_qglbuffer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 126/476
+
+运行测试: libtst_qglfunctions.so (arm64-v8a)
+路径: tests/qtbase/qglfunctions/libtst_qglfunctions.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 127/476
+
+运行测试: libtst_qglobal.so (arm64-v8a)
+路径: tests/qtbase/qglobal/libtst_qglobal.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 128/476
+
+运行测试: libtst_qglobalstatic.so (arm64-v8a)
+路径: tests/qtbase/qglobalstatic/libtst_qglobalstatic.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 129/476
+
+运行测试: libtst_qglthreads.so (arm64-v8a)
+路径: tests/qtbase/qglthreads/libtst_qglthreads.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 130/476
+
+运行测试: libtst_qglyphrun.so (arm64-v8a)
+路径: tests/qtbase/qglyphrun/libtst_qglyphrun.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 131/476
+
+运行测试: libtst_qgraphicseffect.so (arm64-v8a)
+路径: tests/qtbase/qgraphicseffect/libtst_qgraphicseffect.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153738
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153738
+
+============================================================
+进度: 132/476
+
+运行测试: libtst_qgraphicseffectsource.so (arm64-v8a)
+路径: tests/qtbase/qgraphicseffectsource/libtst_qgraphicseffectsource.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 133/476
+
+运行测试: libtst_qgraphicsgridlayout.so (arm64-v8a)
+路径: tests/qtbase/qgraphicsgridlayout/libtst_qgraphicsgridlayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153741
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153741
+
+============================================================
+进度: 134/476
+
+运行测试: libtst_qgraphicsitemanimation.so (arm64-v8a)
+路径: tests/qtbase/qgraphicsitemanimation/libtst_qgraphicsitemanimation.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 135/476
+
+运行测试: libtst_qgraphicslayout.so (arm64-v8a)
+路径: tests/qtbase/qgraphicslayout/libtst_qgraphicslayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153744
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153744
+
+============================================================
+进度: 136/476
+
+运行测试: libtst_qgraphicslayoutitem.so (arm64-v8a)
+路径: tests/qtbase/qgraphicslayoutitem/libtst_qgraphicslayoutitem.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 137/476
+
+运行测试: libtst_qgraphicslinearlayout.so (arm64-v8a)
+路径: tests/qtbase/qgraphicslinearlayout/libtst_qgraphicslinearlayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153747
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153747
+
+============================================================
+进度: 138/476
+
+运行测试: libtst_qgraphicsobject.so (arm64-v8a)
+路径: tests/qtbase/qgraphicsobject/libtst_qgraphicsobject.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 139/476
+
+运行测试: libtst_qgraphicspixmapitem.so (arm64-v8a)
+路径: tests/qtbase/qgraphicspixmapitem/libtst_qgraphicspixmapitem.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 140/476
+
+运行测试: libtst_qgraphicspolygonitem.so (arm64-v8a)
+路径: tests/qtbase/qgraphicspolygonitem/libtst_qgraphicspolygonitem.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 141/476
+
+运行测试: libtst_qgraphicstransform.so (arm64-v8a)
+路径: tests/qtbase/qgraphicstransform/libtst_qgraphicstransform.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 142/476
+
+运行测试: libtst_qgraphicsview.so (arm64-v8a)
+路径: tests/qtbase/qgraphicsview/libtst_qgraphicsview.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153754
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153754
+
+============================================================
+进度: 143/476
+
+运行测试: libtst_qgridlayout.so (arm64-v8a)
+路径: tests/qtbase/qgridlayout/libtst_qgridlayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153755
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153755
+
+============================================================
+进度: 144/476
+
+运行测试: libtst_qgroupbox.so (arm64-v8a)
+路径: tests/qtbase/qgroupbox/libtst_qgroupbox.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 145/476
+
+运行测试: libtst_qguieventdispatcher.so (arm64-v8a)
+路径: tests/qtbase/qguieventdispatcher/libtst_qguieventdispatcher.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 146/476
+
+运行测试: libtst_qguieventloop.so (arm64-v8a)
+路径: tests/qtbase/qguieventloop/libtst_qguieventloop.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 147/476
+
+运行测试: libtst_qguimetatype.so (arm64-v8a)
+路径: tests/qtbase/qguimetatype/libtst_qguimetatype.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 148/476
+
+运行测试: libtst_qguitimer.so (arm64-v8a)
+路径: tests/qtbase/qguitimer/libtst_qguitimer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 149/476
+
+运行测试: libtst_qhash.so (arm64-v8a)
+路径: tests/qtbase/qhash/libtst_qhash.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 150/476
+
+运行测试: libtst_qhashfunctions.so (arm64-v8a)
+路径: tests/qtbase/qhashfunctions/libtst_qhashfunctions.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 151/476
+
+运行测试: libtst_qhash_strictiterators.so (arm64-v8a)
+路径: tests/qtbase/qhash_strictiterators/libtst_qhash_strictiterators.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 152/476
+
+运行测试: libtst_qheaderview.so (arm64-v8a)
+路径: tests/qtbase/qheaderview/libtst_qheaderview.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 153/476
+
+运行测试: libtst_qhighdpiscaling.so (arm64-v8a)
+路径: tests/qtbase/qhighdpiscaling/libtst_qhighdpiscaling.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 154/476
+
+运行测试: libtst_qhooks.so (arm64-v8a)
+路径: tests/qtbase/qhooks/libtst_qhooks.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 155/476
+
+运行测试: libtst_qhostaddress.so (arm64-v8a)
+路径: tests/qtbase/qhostaddress/libtst_qhostaddress.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 156/476
+
+运行测试: libtst_qicoimageformat.so (arm64-v8a)
+路径: tests/qtbase/qicoimageformat/libtst_qicoimageformat.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 157/476
+
+运行测试: libtst_qicon.so (arm64-v8a)
+路径: tests/qtbase/qicon/libtst_qicon.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 158/476
+
+运行测试: libtst_qiconhighdpi.so (arm64-v8a)
+路径: tests/qtbase/qiconhighdpi/libtst_qiconhighdpi.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 159/476
+
+运行测试: libtst_qidentityproxymodel.so (arm64-v8a)
+路径: tests/qtbase/qidentityproxymodel/libtst_qidentityproxymodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 160/476
+
+运行测试: libtst_qimage.so (arm64-v8a)
+路径: tests/qtbase/qimage/libtst_qimage.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 161/476
+
+运行测试: libtst_qimageiohandler.so (arm64-v8a)
+路径: tests/qtbase/qimageiohandler/libtst_qimageiohandler.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 162/476
+
+运行测试: libtst_qimagereader.so (arm64-v8a)
+路径: tests/qtbase/qimagereader/libtst_qimagereader.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 163/476
+
+运行测试: libtst_qimagewriter.so (arm64-v8a)
+路径: tests/qtbase/qimagewriter/libtst_qimagewriter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 164/476
+
+运行测试: libtst_qinputcontrol.so (arm64-v8a)
+路径: tests/qtbase/qinputcontrol/libtst_qinputcontrol.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 165/476
+
+运行测试: libtst_qinputdialog.so (arm64-v8a)
+路径: tests/qtbase/qinputdialog/libtst_qinputdialog.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 166/476
+
+运行测试: libtst_qinputmethod.so (arm64-v8a)
+路径: tests/qtbase/qinputmethod/libtst_qinputmethod.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153909
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153909
+
+============================================================
+进度: 167/476
+
+运行测试: libtst_qintvalidator.so (arm64-v8a)
+路径: tests/qtbase/qintvalidator/libtst_qintvalidator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 168/476
+
+运行测试: libtst_qiodevice.so (arm64-v8a)
+路径: tests/qtbase/qiodevice/libtst_qiodevice.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 169/476
+
+运行测试: libtst_qitemdelegate.so (arm64-v8a)
+路径: tests/qtbase/qitemdelegate/libtst_qitemdelegate.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153921
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153921
+
+============================================================
+进度: 170/476
+
+运行测试: libtst_qitemeditorfactory.so (arm64-v8a)
+路径: tests/qtbase/qitemeditorfactory/libtst_qitemeditorfactory.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 171/476
+
+运行测试: libtst_qitemmodel.so (arm64-v8a)
+路径: tests/qtbase/qitemmodel/libtst_qitemmodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 172/476
+
+运行测试: libtst_qitemselectionmodel.so (arm64-v8a)
+路径: tests/qtbase/qitemselectionmodel/libtst_qitemselectionmodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 173/476
+
+运行测试: libtst_qitemview.so (arm64-v8a)
+路径: tests/qtbase/qitemview/libtst_qitemview.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 174/476
+
+运行测试: libtst_qkeyevent.so (arm64-v8a)
+路径: tests/qtbase/qkeyevent/libtst_qkeyevent.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153935
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153935
+
+============================================================
+进度: 175/476
+
+运行测试: libtst_qkeysequence.so (arm64-v8a)
+路径: tests/qtbase/qkeysequence/libtst_qkeysequence.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 176/476
+
+运行测试: libtst_qkeysequenceedit.so (arm64-v8a)
+路径: tests/qtbase/qkeysequenceedit/libtst_qkeysequenceedit.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 177/476
+
+运行测试: libtst_qlabel.so (arm64-v8a)
+路径: tests/qtbase/qlabel/libtst_qlabel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153944
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153944
+
+============================================================
+进度: 178/476
+
+运行测试: libtst_qlatin1string.so (arm64-v8a)
+路径: tests/qtbase/qlatin1string/libtst_qlatin1string.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 179/476
+
+运行测试: libtst_qlayout.so (arm64-v8a)
+路径: tests/qtbase/qlayout/libtst_qlayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 180/476
+
+运行测试: libtst_qlcdnumber.so (arm64-v8a)
+路径: tests/qtbase/qlcdnumber/libtst_qlcdnumber.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 181/476
+
+运行测试: libtst_qline.so (arm64-v8a)
+路径: tests/qtbase/qline/libtst_qline.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 182/476
+
+运行测试: libtst_qlineedit.so (arm64-v8a)
+路径: tests/qtbase/qlineedit/libtst_qlineedit.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 183/476
+
+运行测试: libtst_qlinkedlist.so (arm64-v8a)
+路径: tests/qtbase/qlinkedlist/libtst_qlinkedlist.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 184/476
+
+运行测试: libtst_qlist.so (arm64-v8a)
+路径: tests/qtbase/qlist/libtst_qlist.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 185/476
+
+运行测试: libtst_qlistview.so (arm64-v8a)
+路径: tests/qtbase/qlistview/libtst_qlistview.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206153955
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206153955
+
+============================================================
+进度: 186/476
+
+运行测试: libtst_qlist_strictiterators.so (arm64-v8a)
+路径: tests/qtbase/qlist_strictiterators/libtst_qlist_strictiterators.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 187/476
+
+运行测试: libtst_qlockfile.so (arm64-v8a)
+路径: tests/qtbase/qlockfile/libtst_qlockfile.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 188/476
+
+运行测试: libtst_qloggingcategory.so (arm64-v8a)
+路径: tests/qtbase/qloggingcategory/libtst_qloggingcategory.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 189/476
+
+运行测试: libtst_qatomicinteger_qlonglong.so (arm64-v8a)
+路径: tests/qtbase/qlonglong/libtst_qatomicinteger_qlonglong.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 190/476
+
+运行测试: libtst_qmakearray.so (arm64-v8a)
+路径: tests/qtbase/qmakearray/libtst_qmakearray.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 191/476
+
+运行测试: libtst_qmap.so (arm64-v8a)
+路径: tests/qtbase/qmap/libtst_qmap.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 192/476
+
+运行测试: libtst_qmap_strictiterators.so (arm64-v8a)
+路径: tests/qtbase/qmap_strictiterators/libtst_qmap_strictiterators.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 193/476
+
+运行测试: libtst_qmargins.so (arm64-v8a)
+路径: tests/qtbase/qmargins/libtst_qmargins.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 194/476
+
+运行测试: libtst_qmath.so (arm64-v8a)
+路径: tests/qtbase/qmath/libtst_qmath.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 195/476
+
+运行测试: libtst_qmatrixnxn.so (arm64-v8a)
+路径: tests/qtbase/qmatrixnxn/libtst_qmatrixnxn.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 196/476
+
+运行测试: libtst_qmdiarea.so (arm64-v8a)
+路径: tests/qtbase/qmdiarea/libtst_qmdiarea.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 197/476
+
+运行测试: libtst_qmdisubwindow.so (arm64-v8a)
+路径: tests/qtbase/qmdisubwindow/libtst_qmdisubwindow.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 198/476
+
+运行测试: libtst_qmenu.so (arm64-v8a)
+路径: tests/qtbase/qmenu/libtst_qmenu.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 199/476
+
+运行测试: libtst_qmenubar.so (arm64-v8a)
+路径: tests/qtbase/qmenubar/libtst_qmenubar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154029
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154029
+
+============================================================
+进度: 200/476
+
+运行测试: libtst_qmessageauthenticationcode.so (arm64-v8a)
+路径: tests/qtbase/qmessageauthenticationcode/libtst_qmessageauthenticationcode.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 201/476
+
+运行测试: libtst_qmessagebox.so (arm64-v8a)
+路径: tests/qtbase/qmessagebox/libtst_qmessagebox.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154034
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154034
+
+============================================================
+进度: 202/476
+
+运行测试: libtst_qmetaenum.so (arm64-v8a)
+路径: tests/qtbase/qmetaenum/libtst_qmetaenum.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 203/476
+
+运行测试: libtst_qmetamethod.so (arm64-v8a)
+路径: tests/qtbase/qmetamethod/libtst_qmetamethod.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 204/476
+
+运行测试: libtst_qmetaobject.so (arm64-v8a)
+路径: tests/qtbase/qmetaobject/libtst_qmetaobject.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 205/476
+
+运行测试: libtst_qmetaobjectbuilder.so (arm64-v8a)
+路径: tests/qtbase/qmetaobjectbuilder/libtst_qmetaobjectbuilder.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 206/476
+
+运行测试: libtst_qmetaproperty.so (arm64-v8a)
+路径: tests/qtbase/qmetaproperty/libtst_qmetaproperty.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 207/476
+
+运行测试: libtst_qmetatype.so (arm64-v8a)
+路径: tests/qtbase/qmetatype/libtst_qmetatype.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154042
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154042
+
+============================================================
+进度: 208/476
+
+运行测试: libtst_qmimedata.so (arm64-v8a)
+路径: tests/qtbase/qmimedata/libtst_qmimedata.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 209/476
+
+运行测试: libtst_qmouseevent.so (arm64-v8a)
+路径: tests/qtbase/qmouseevent/libtst_qmouseevent.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 210/476
+
+运行测试: libtst_qmouseevent_modal.so (arm64-v8a)
+路径: tests/qtbase/qmouseevent_modal/libtst_qmouseevent_modal.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 211/476
+
+运行测试: libtst_qmovie.so (arm64-v8a)
+路径: tests/qtbase/qmovie/libtst_qmovie.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 212/476
+
+运行测试: libtst_qmutex.so (arm64-v8a)
+路径: tests/qtbase/qmutex/libtst_qmutex.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 213/476
+
+运行测试: libtst_qmutexlocker.so (arm64-v8a)
+路径: tests/qtbase/qmutexlocker/libtst_qmutexlocker.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 214/476
+
+运行测试: libtst_qnetworkaccessmanager.so (arm64-v8a)
+路径: tests/qtbase/qnetworkaccessmanager/libtst_qnetworkaccessmanager.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 215/476
+
+运行测试: libtst_qnetworkaccessmanager_and_qprogressdialog.so (arm64-v8a)
+路径: tests/qtbase/qnetworkaccessmanager_and_qprogressdialog/libtst_qnetworkaccessmanager_and_qprogressdialog.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 216/476
+
+运行测试: libtst_qnetworkaddressentry.so (arm64-v8a)
+路径: tests/qtbase/qnetworkaddressentry/libtst_qnetworkaddressentry.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 217/476
+
+运行测试: libtst_qnetworkcachemetadata.so (arm64-v8a)
+路径: tests/qtbase/qnetworkcachemetadata/libtst_qnetworkcachemetadata.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 218/476
+
+运行测试: libtst_qnetworkconfiguration.so (arm64-v8a)
+路径: tests/qtbase/qnetworkconfiguration/libtst_qnetworkconfiguration.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 219/476
+
+运行测试: libtst_qnetworkconfigurationmanager.so (arm64-v8a)
+路径: tests/qtbase/qnetworkconfigurationmanager/libtst_qnetworkconfigurationmanager.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 220/476
+
+运行测试: libtst_qnetworkconfigurationmanagerqappless.so (arm64-v8a)
+路径: tests/qtbase/qnetworkconfigurationmanagerqappless/libtst_qnetworkconfigurationmanagerqappless.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 221/476
+
+运行测试: libtst_qnetworkcookie.so (arm64-v8a)
+路径: tests/qtbase/qnetworkcookie/libtst_qnetworkcookie.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 222/476
+
+运行测试: libtst_qnetworkcookiejar.so (arm64-v8a)
+路径: tests/qtbase/qnetworkcookiejar/libtst_qnetworkcookiejar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 223/476
+
+运行测试: libtst_qnetworkdatagram.so (arm64-v8a)
+路径: tests/qtbase/qnetworkdatagram/libtst_qnetworkdatagram.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 224/476
+
+运行测试: libtst_qnetworkdiskcache.so (arm64-v8a)
+路径: tests/qtbase/qnetworkdiskcache/libtst_qnetworkdiskcache.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 225/476
+
+运行测试: libtst_qnetworkinterface.so (arm64-v8a)
+路径: tests/qtbase/qnetworkinterface/libtst_qnetworkinterface.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 226/476
+
+运行测试: libtst_qnetworkproxy.so (arm64-v8a)
+路径: tests/qtbase/qnetworkproxy/libtst_qnetworkproxy.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 227/476
+
+运行测试: libtst_qnetworkproxyfactory.so (arm64-v8a)
+路径: tests/qtbase/qnetworkproxyfactory/libtst_qnetworkproxyfactory.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 228/476
+
+运行测试: libtst_qnetworkrequest.so (arm64-v8a)
+路径: tests/qtbase/qnetworkrequest/libtst_qnetworkrequest.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 229/476
+
+运行测试: libtst_qnodebug.so (arm64-v8a)
+路径: tests/qtbase/qnodebug/libtst_qnodebug.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 230/476
+
+运行测试: libtst_qnumeric.so (arm64-v8a)
+路径: tests/qtbase/qnumeric/libtst_qnumeric.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 231/476
+
+运行测试: libtst_qobject.so (arm64-v8a)
+路径: tests/qtbase/qobject/libtst_qobject.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 232/476
+
+运行测试: libtst_qoffsetstringarray.so (arm64-v8a)
+路径: tests/qtbase/qoffsetstringarray/libtst_qoffsetstringarray.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 233/476
+
+运行测试: libtst_qopengl.so (arm64-v8a)
+路径: tests/qtbase/qopengl/libtst_qopengl.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154330
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154330
+
+============================================================
+进度: 234/476
+
+运行测试: libtst_qopenglconfig.so (arm64-v8a)
+路径: tests/qtbase/qopenglconfig/libtst_qopenglconfig.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 235/476
+
+运行测试: libtst_qopenglwidget.so (arm64-v8a)
+路径: tests/qtbase/qopenglwidget/libtst_qopenglwidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154333
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154333
+
+============================================================
+进度: 236/476
+
+运行测试: libtst_qopenglwindow.so (arm64-v8a)
+路径: tests/qtbase/qopenglwindow/libtst_qopenglwindow.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 237/476
+
+运行测试: libtst_qpagelayout.so (arm64-v8a)
+路径: tests/qtbase/qpagelayout/libtst_qpagelayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 238/476
+
+运行测试: libtst_qpagesize.so (arm64-v8a)
+路径: tests/qtbase/qpagesize/libtst_qpagesize.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 239/476
+
+运行测试: libtst_qpaintengine.so (arm64-v8a)
+路径: tests/qtbase/qpaintengine/libtst_qpaintengine.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 240/476
+
+运行测试: libtst_qpainter.so (arm64-v8a)
+路径: tests/qtbase/qpainter/libtst_qpainter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 241/476
+
+运行测试: libtst_qpainterpath.so (arm64-v8a)
+路径: tests/qtbase/qpainterpath/libtst_qpainterpath.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 242/476
+
+运行测试: libtst_qpainterpathstroker.so (arm64-v8a)
+路径: tests/qtbase/qpainterpathstroker/libtst_qpainterpathstroker.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 243/476
+
+运行测试: libtst_qpair.so (arm64-v8a)
+路径: tests/qtbase/qpair/libtst_qpair.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 244/476
+
+运行测试: libtst_qpalette.so (arm64-v8a)
+路径: tests/qtbase/qpalette/libtst_qpalette.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 245/476
+
+运行测试: libtst_qparallelanimationgroup.so (arm64-v8a)
+路径: tests/qtbase/qparallelanimationgroup/libtst_qparallelanimationgroup.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 246/476
+
+运行测试: libtst_qpassworddigestor.so (arm64-v8a)
+路径: tests/qtbase/qpassworddigestor/libtst_qpassworddigestor.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 247/476
+
+运行测试: libtst_qpauseanimation.so (arm64-v8a)
+路径: tests/qtbase/qpauseanimation/libtst_qpauseanimation.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 248/476
+
+运行测试: libtst_qpdfwriter.so (arm64-v8a)
+路径: tests/qtbase/qpdfwriter/libtst_qpdfwriter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 249/476
+
+运行测试: libtst_qpen.so (arm64-v8a)
+路径: tests/qtbase/qpen/libtst_qpen.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 250/476
+
+运行测试: libtst_qpicture.so (arm64-v8a)
+路径: tests/qtbase/qpicture/libtst_qpicture.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 251/476
+
+运行测试: libtst_qpixelformat.so (arm64-v8a)
+路径: tests/qtbase/qpixelformat/libtst_qpixelformat.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 252/476
+
+运行测试: libtst_qpixmap.so (arm64-v8a)
+路径: tests/qtbase/qpixmap/libtst_qpixmap.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154408
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154408
+
+============================================================
+进度: 253/476
+
+运行测试: libtst_qpixmapfilter.so (arm64-v8a)
+路径: tests/qtbase/qpixmapfilter/libtst_qpixmapfilter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 254/476
+
+运行测试: libtst_qplaintextedit.so (arm64-v8a)
+路径: tests/qtbase/qplaintextedit/libtst_qplaintextedit.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 255/476
+
+运行测试: libtst_qplugin.so (arm64-v8a)
+路径: tests/qtbase/qplugin/libtst_qplugin.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 256/476
+
+运行测试: libtst_qpoint.so (arm64-v8a)
+路径: tests/qtbase/qpoint/libtst_qpoint.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 257/476
+
+运行测试: libtst_qpointer.so (arm64-v8a)
+路径: tests/qtbase/qpointer/libtst_qpointer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 258/476
+
+运行测试: libtst_qpointf.so (arm64-v8a)
+路径: tests/qtbase/qpointf/libtst_qpointf.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 259/476
+
+运行测试: libtst_qpolygon.so (arm64-v8a)
+路径: tests/qtbase/qpolygon/libtst_qpolygon.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 260/476
+
+运行测试: libtst_qprintdevice.so (arm64-v8a)
+路径: tests/qtbase/qprintdevice/libtst_qprintdevice.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 261/476
+
+运行测试: libtst_qprinter.so (arm64-v8a)
+路径: tests/qtbase/qprinter/libtst_qprinter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 262/476
+
+运行测试: libtst_qprinterinfo.so (arm64-v8a)
+路径: tests/qtbase/qprinterinfo/libtst_qprinterinfo.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 263/476
+
+运行测试: libtst_qprocessenvironment.so (arm64-v8a)
+路径: tests/qtbase/qprocessenvironment/libtst_qprocessenvironment.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 264/476
+
+运行测试: libtst_qprocess_and_guieventloop.so (arm64-v8a)
+路径: tests/qtbase/qprocess_and_guieventloop/libtst_qprocess_and_guieventloop.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 265/476
+
+运行测试: libtst_qprogressbar.so (arm64-v8a)
+路径: tests/qtbase/qprogressbar/libtst_qprogressbar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154448
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154448
+
+============================================================
+进度: 266/476
+
+运行测试: libtst_qprogressdialog.so (arm64-v8a)
+路径: tests/qtbase/qprogressdialog/libtst_qprogressdialog.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 267/476
+
+运行测试: libtst_qpropertyanimation.so (arm64-v8a)
+路径: tests/qtbase/qpropertyanimation/libtst_qpropertyanimation.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 268/476
+
+运行测试: libtst_qatomicinteger_qptrdiff.so (arm64-v8a)
+路径: tests/qtbase/qptrdiff/libtst_qatomicinteger_qptrdiff.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 269/476
+
+运行测试: libtst_qpushbutton.so (arm64-v8a)
+路径: tests/qtbase/qpushbutton/libtst_qpushbutton.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 270/476
+
+运行测试: libtst_qquaternion.so (arm64-v8a)
+路径: tests/qtbase/qquaternion/libtst_qquaternion.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 271/476
+
+运行测试: libtst_qqueue.so (arm64-v8a)
+路径: tests/qtbase/qqueue/libtst_qqueue.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 272/476
+
+运行测试: libtst_qradiobutton.so (arm64-v8a)
+路径: tests/qtbase/qradiobutton/libtst_qradiobutton.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 273/476
+
+运行测试: libtst_qrand.so (arm64-v8a)
+路径: tests/qtbase/qrand/libtst_qrand.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 274/476
+
+运行测试: libtst_qrandomgenerator.so (arm64-v8a)
+路径: tests/qtbase/qrandomgenerator/libtst_qrandomgenerator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 275/476
+
+运行测试: libtst_qrasterwindow.so (arm64-v8a)
+路径: tests/qtbase/qrasterwindow/libtst_qrasterwindow.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 276/476
+
+运行测试: libtst_qrawfont.so (arm64-v8a)
+路径: tests/qtbase/qrawfont/libtst_qrawfont.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 277/476
+
+运行测试: libtst_qreadlocker.so (arm64-v8a)
+路径: tests/qtbase/qreadlocker/libtst_qreadlocker.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 278/476
+
+运行测试: libtst_qreadwritelock.so (arm64-v8a)
+路径: tests/qtbase/qreadwritelock/libtst_qreadwritelock.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 279/476
+
+运行测试: libtst_qrect.so (arm64-v8a)
+路径: tests/qtbase/qrect/libtst_qrect.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 280/476
+
+运行测试: libtst_qregexp.so (arm64-v8a)
+路径: tests/qtbase/qregexp/libtst_qregexp.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 281/476
+
+运行测试: libtst_qregexpvalidator.so (arm64-v8a)
+路径: tests/qtbase/qregexpvalidator/libtst_qregexpvalidator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 282/476
+
+运行测试: libtst_qregion.so (arm64-v8a)
+路径: tests/qtbase/qregion/libtst_qregion.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 283/476
+
+运行测试: libtst_qregularexpression.so (arm64-v8a)
+路径: tests/qtbase/qregularexpression/libtst_qregularexpression.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 284/476
+
+运行测试: libtst_qregularexpressionvalidator.so (arm64-v8a)
+路径: tests/qtbase/qregularexpressionvalidator/libtst_qregularexpressionvalidator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 285/476
+
+运行测试: libtst_qresourceengine.so (arm64-v8a)
+路径: tests/qtbase/qresourceengine/libtst_qresourceengine.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 286/476
+
+运行测试: libtst_qresultstore.so (arm64-v8a)
+路径: tests/qtbase/qresultstore/libtst_qresultstore.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 287/476
+
+运行测试: libtst_qrhi.so (arm64-v8a)
+路径: tests/qtbase/qrhi/libtst_qrhi.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 288/476
+
+运行测试: libtst_qringbuffer.so (arm64-v8a)
+路径: tests/qtbase/qringbuffer/libtst_qringbuffer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 289/476
+
+运行测试: libtst_qsavefile.so (arm64-v8a)
+路径: tests/qtbase/qsavefile/libtst_qsavefile.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 290/476
+
+运行测试: libtst_qscopedpointer.so (arm64-v8a)
+路径: tests/qtbase/qscopedpointer/libtst_qscopedpointer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 291/476
+
+运行测试: libtst_qscopedvaluerollback.so (arm64-v8a)
+路径: tests/qtbase/qscopedvaluerollback/libtst_qscopedvaluerollback.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 292/476
+
+运行测试: libtst_qscopeguard.so (arm64-v8a)
+路径: tests/qtbase/qscopeguard/libtst_qscopeguard.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 293/476
+
+运行测试: libtst_qscreen.so (arm64-v8a)
+路径: tests/qtbase/qscreen/libtst_qscreen.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 294/476
+
+运行测试: libtst_qscrollarea.so (arm64-v8a)
+路径: tests/qtbase/qscrollarea/libtst_qscrollarea.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154554
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154554
+
+============================================================
+进度: 295/476
+
+运行测试: libtst_qscrollbar.so (arm64-v8a)
+路径: tests/qtbase/qscrollbar/libtst_qscrollbar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154556
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154556
+
+============================================================
+进度: 296/476
+
+运行测试: libtst_qscroller.so (arm64-v8a)
+路径: tests/qtbase/qscroller/libtst_qscroller.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154558
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154558
+
+============================================================
+进度: 297/476
+
+运行测试: libtst_qsemaphore.so (arm64-v8a)
+路径: tests/qtbase/qsemaphore/libtst_qsemaphore.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 298/476
+
+运行测试: libtst_qsequentialanimationgroup.so (arm64-v8a)
+路径: tests/qtbase/qsequentialanimationgroup/libtst_qsequentialanimationgroup.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 299/476
+
+运行测试: libtst_qset.so (arm64-v8a)
+路径: tests/qtbase/qset/libtst_qset.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 300/476
+
+运行测试: libtst_qsettings.so (arm64-v8a)
+路径: tests/qtbase/qsettings/libtst_qsettings.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 301/476
+
+运行测试: libtst_qshader.so (arm64-v8a)
+路径: tests/qtbase/qshader/libtst_qshader.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 302/476
+
+运行测试: libtst_qshadergenerator.so (arm64-v8a)
+路径: tests/qtbase/qshadergenerator/libtst_qshadergenerator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 303/476
+
+运行测试: libtst_qshadergraph.so (arm64-v8a)
+路径: tests/qtbase/qshadergraph/libtst_qshadergraph.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 304/476
+
+运行测试: libtst_qshadergraphloader.so (arm64-v8a)
+路径: tests/qtbase/qshadergraphloader/libtst_qshadergraphloader.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 305/476
+
+运行测试: libtst_qshadernodes.so (arm64-v8a)
+路径: tests/qtbase/qshadernodes/libtst_qshadernodes.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 306/476
+
+运行测试: libtst_qshadernodesloader.so (arm64-v8a)
+路径: tests/qtbase/qshadernodesloader/libtst_qshadernodesloader.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 307/476
+
+运行测试: libtst_qsharedpointer.so (arm64-v8a)
+路径: tests/qtbase/qsharedpointer/libtst_qsharedpointer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 308/476
+
+运行测试: libtst_qsharedpointer_and_qwidget.so (arm64-v8a)
+路径: tests/qtbase/qsharedpointer_and_qwidget/libtst_qsharedpointer_and_qwidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 309/476
+
+运行测试: libtst_qshortcut.so (arm64-v8a)
+路径: tests/qtbase/qshortcut/libtst_qshortcut.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154639
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154639
+
+============================================================
+进度: 310/476
+
+运行测试: libtst_qsignalblocker.so (arm64-v8a)
+路径: tests/qtbase/qsignalblocker/libtst_qsignalblocker.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 311/476
+
+运行测试: libtst_qsignalmapper.so (arm64-v8a)
+路径: tests/qtbase/qsignalmapper/libtst_qsignalmapper.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 312/476
+
+运行测试: libtst_qsignalspy.so (arm64-v8a)
+路径: tests/qtbase/qsignalspy/libtst_qsignalspy.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 313/476
+
+运行测试: libtst_qsize.so (arm64-v8a)
+路径: tests/qtbase/qsize/libtst_qsize.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 314/476
+
+运行测试: libtst_qsizef.so (arm64-v8a)
+路径: tests/qtbase/qsizef/libtst_qsizef.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 315/476
+
+运行测试: libtst_qsizegrip.so (arm64-v8a)
+路径: tests/qtbase/qsizegrip/libtst_qsizegrip.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154651
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154651
+
+============================================================
+进度: 316/476
+
+运行测试: libtst_qsizepolicy.so (arm64-v8a)
+路径: tests/qtbase/qsizepolicy/libtst_qsizepolicy.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 317/476
+
+运行测试: libtst_qslider.so (arm64-v8a)
+路径: tests/qtbase/qslider/libtst_qslider.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 318/476
+
+运行测试: libtst_qsortfilterproxymodel_recursive.so (arm64-v8a)
+路径: tests/qtbase/qsortfilterproxymodel_recursive/libtst_qsortfilterproxymodel_recursive.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 319/476
+
+运行测试: libtst_qsortfilterproxymodel_regexp.so (arm64-v8a)
+路径: tests/qtbase/qsortfilterproxymodel_regexp/libtst_qsortfilterproxymodel_regexp.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 320/476
+
+运行测试: libtst_qsortfilterproxymodel_regularexpression.so (arm64-v8a)
+路径: tests/qtbase/qsortfilterproxymodel_regularexpression/libtst_qsortfilterproxymodel_regularexpression.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 321/476
+
+运行测试: libtst_qspinbox.so (arm64-v8a)
+路径: tests/qtbase/qspinbox/libtst_qspinbox.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154702
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154702
+
+============================================================
+进度: 322/476
+
+运行测试: libtst_qsplitter.so (arm64-v8a)
+路径: tests/qtbase/qsplitter/libtst_qsplitter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154703
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154703
+
+============================================================
+进度: 323/476
+
+运行测试: libtst_qsql.so (arm64-v8a)
+路径: tests/qtbase/qsql/libtst_qsql.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 324/476
+
+运行测试: libtst_qsqldatabase.so (arm64-v8a)
+路径: tests/qtbase/qsqldatabase/libtst_qsqldatabase.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 325/476
+
+运行测试: libtst_qsqldriver.so (arm64-v8a)
+路径: tests/qtbase/qsqldriver/libtst_qsqldriver.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 326/476
+
+运行测试: libtst_qsqlerror.so (arm64-v8a)
+路径: tests/qtbase/qsqlerror/libtst_qsqlerror.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 327/476
+
+运行测试: libtst_qsqlfield.so (arm64-v8a)
+路径: tests/qtbase/qsqlfield/libtst_qsqlfield.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 328/476
+
+运行测试: libtst_qsqlquery.so (arm64-v8a)
+路径: tests/qtbase/qsqlquery/libtst_qsqlquery.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 329/476
+
+运行测试: libtst_qsqlquerymodel.so (arm64-v8a)
+路径: tests/qtbase/qsqlquerymodel/libtst_qsqlquerymodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 330/476
+
+运行测试: libtst_qsqlrecord.so (arm64-v8a)
+路径: tests/qtbase/qsqlrecord/libtst_qsqlrecord.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 331/476
+
+运行测试: libtst_qsqlrelationaldelegate.so (arm64-v8a)
+路径: tests/qtbase/qsqlrelationaldelegate/libtst_qsqlrelationaldelegate.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 332/476
+
+运行测试: libtst_qsqlrelationaltablemodel.so (arm64-v8a)
+路径: tests/qtbase/qsqlrelationaltablemodel/libtst_qsqlrelationaltablemodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 333/476
+
+运行测试: libtst_qsqlresult.so (arm64-v8a)
+路径: tests/qtbase/qsqlresult/libtst_qsqlresult.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 334/476
+
+运行测试: libtst_qsqltablemodel.so (arm64-v8a)
+路径: tests/qtbase/qsqltablemodel/libtst_qsqltablemodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 335/476
+
+运行测试: libtst_qsqlthread.so (arm64-v8a)
+路径: tests/qtbase/qsqlthread/libtst_qsqlthread.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 336/476
+
+运行测试: libtst_qsslcertificate.so (arm64-v8a)
+路径: tests/qtbase/qsslcertificate/libtst_qsslcertificate.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 337/476
+
+运行测试: libtst_qsslcipher.so (arm64-v8a)
+路径: tests/qtbase/qsslcipher/libtst_qsslcipher.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 338/476
+
+运行测试: libtst_qsslellipticcurve.so (arm64-v8a)
+路径: tests/qtbase/qsslellipticcurve/libtst_qsslellipticcurve.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 339/476
+
+运行测试: libtst_qsslerror.so (arm64-v8a)
+路径: tests/qtbase/qsslerror/libtst_qsslerror.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 340/476
+
+运行测试: libtst_qsslkey.so (arm64-v8a)
+路径: tests/qtbase/qsslkey/libtst_qsslkey.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 341/476
+
+运行测试: libtst_qstackedlayout.so (arm64-v8a)
+路径: tests/qtbase/qstackedlayout/libtst_qstackedlayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154947
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154947
+
+============================================================
+进度: 342/476
+
+运行测试: libtst_qstackedwidget.so (arm64-v8a)
+路径: tests/qtbase/qstackedwidget/libtst_qstackedwidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154948
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154948
+
+============================================================
+进度: 343/476
+
+运行测试: libtst_qstandarditem.so (arm64-v8a)
+路径: tests/qtbase/qstandarditem/libtst_qstandarditem.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 344/476
+
+运行测试: libtst_qstandarditemmodel.so (arm64-v8a)
+路径: tests/qtbase/qstandarditemmodel/libtst_qstandarditemmodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 345/476
+
+运行测试: libtst_qstandardpaths.so (arm64-v8a)
+路径: tests/qtbase/qstandardpaths/libtst_qstandardpaths.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206154952
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206154952
+
+============================================================
+进度: 346/476
+
+运行测试: libtst_qstate.so (arm64-v8a)
+路径: tests/qtbase/qstate/libtst_qstate.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 347/476
+
+运行测试: libtst_qstatemachine.so (arm64-v8a)
+路径: tests/qtbase/qstatemachine/libtst_qstatemachine.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 348/476
+
+运行测试: libtst_qstatictext.so (arm64-v8a)
+路径: tests/qtbase/qstatictext/libtst_qstatictext.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 349/476
+
+运行测试: libtst_qstatusbar.so (arm64-v8a)
+路径: tests/qtbase/qstatusbar/libtst_qstatusbar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206155006
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206155006
+
+============================================================
+进度: 350/476
+
+运行测试: libtst_qstl.so (arm64-v8a)
+路径: tests/qtbase/qstl/libtst_qstl.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 351/476
+
+运行测试: libtst_qstorageinfo.so (arm64-v8a)
+路径: tests/qtbase/qstorageinfo/libtst_qstorageinfo.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 352/476
+
+运行测试: libtst_qstring.so (arm64-v8a)
+路径: tests/qtbase/qstring/libtst_qstring.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 353/476
+
+运行测试: libtst_qstringapisymmetry.so (arm64-v8a)
+路径: tests/qtbase/qstringapisymmetry/libtst_qstringapisymmetry.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 354/476
+
+运行测试: libtst_qstringbuilder1.so (arm64-v8a)
+路径: tests/qtbase/qstringbuilder1/libtst_qstringbuilder1.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 355/476
+
+运行测试: libtst_qstringbuilder2.so (arm64-v8a)
+路径: tests/qtbase/qstringbuilder2/libtst_qstringbuilder2.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 356/476
+
+运行测试: libtst_qstringbuilder3.so (arm64-v8a)
+路径: tests/qtbase/qstringbuilder3/libtst_qstringbuilder3.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 357/476
+
+运行测试: libtst_qstringbuilder4.so (arm64-v8a)
+路径: tests/qtbase/qstringbuilder4/libtst_qstringbuilder4.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 358/476
+
+运行测试: libtst_qstringiterator.so (arm64-v8a)
+路径: tests/qtbase/qstringiterator/libtst_qstringiterator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 359/476
+
+运行测试: libtst_qstringlist.so (arm64-v8a)
+路径: tests/qtbase/qstringlist/libtst_qstringlist.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 360/476
+
+运行测试: libtst_qstringlistmodel.so (arm64-v8a)
+路径: tests/qtbase/qstringlistmodel/libtst_qstringlistmodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 361/476
+
+运行测试: libtst_qstringmatcher.so (arm64-v8a)
+路径: tests/qtbase/qstringmatcher/libtst_qstringmatcher.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 362/476
+
+运行测试: libtst_qstringref.so (arm64-v8a)
+路径: tests/qtbase/qstringref/libtst_qstringref.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 363/476
+
+运行测试: libtst_qstringview.so (arm64-v8a)
+路径: tests/qtbase/qstringview/libtst_qstringview.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 364/476
+
+运行测试: libtst_qstring_no_cast_from_bytearray.so (arm64-v8a)
+路径: tests/qtbase/qstring_no_cast_from_bytearray/libtst_qstring_no_cast_from_bytearray.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 365/476
+
+运行测试: libtst_qstyle.so (arm64-v8a)
+路径: tests/qtbase/qstyle/libtst_qstyle.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 366/476
+
+运行测试: libtst_qstyleoption.so (arm64-v8a)
+路径: tests/qtbase/qstyleoption/libtst_qstyleoption.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 367/476
+
+运行测试: libtst_qsurfaceformat.so (arm64-v8a)
+路径: tests/qtbase/qsurfaceformat/libtst_qsurfaceformat.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 368/476
+
+运行测试: libtst_qsyntaxhighlighter.so (arm64-v8a)
+路径: tests/qtbase/qsyntaxhighlighter/libtst_qsyntaxhighlighter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 369/476
+
+运行测试: libtst_qsystemsemaphore.so (arm64-v8a)
+路径: tests/qtbase/qsystemsemaphore/libtst_qsystemsemaphore.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 370/476
+
+运行测试: libtst_qsystemtrayicon.so (arm64-v8a)
+路径: tests/qtbase/qsystemtrayicon/libtst_qsystemtrayicon.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 371/476
+
+运行测试: libtst_qtabbar.so (arm64-v8a)
+路径: tests/qtbase/qtabbar/libtst_qtabbar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206155040
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206155040
+
+============================================================
+进度: 372/476
+
+运行测试: libtst_qtableview.so (arm64-v8a)
+路径: tests/qtbase/qtableview/libtst_qtableview.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206155041
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206155041
+
+============================================================
+进度: 373/476
+
+运行测试: libtst_qtablewidget.so (arm64-v8a)
+路径: tests/qtbase/qtablewidget/libtst_qtablewidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 374/476
+
+运行测试: libtst_qtabwidget.so (arm64-v8a)
+路径: tests/qtbase/qtabwidget/libtst_qtabwidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 375/476
+
+运行测试: libtst_qtconcurrentfilter.so (arm64-v8a)
+路径: tests/qtbase/qtconcurrentfilter/libtst_qtconcurrentfilter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 376/476
+
+运行测试: libtst_qtconcurrentiteratekernel.so (arm64-v8a)
+路径: tests/qtbase/qtconcurrentiteratekernel/libtst_qtconcurrentiteratekernel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 377/476
+
+运行测试: libtst_qtconcurrentmap.so (arm64-v8a)
+路径: tests/qtbase/qtconcurrentmap/libtst_qtconcurrentmap.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 378/476
+
+运行测试: libtst_qtconcurrentmedian.so (arm64-v8a)
+路径: tests/qtbase/qtconcurrentmedian/libtst_qtconcurrentmedian.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 379/476
+
+运行测试: libtst_qtconcurrentrun.so (arm64-v8a)
+路径: tests/qtbase/qtconcurrentrun/libtst_qtconcurrentrun.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 380/476
+
+运行测试: libtst_qtconcurrentthreadengine.so (arm64-v8a)
+路径: tests/qtbase/qtconcurrentthreadengine/libtst_qtconcurrentthreadengine.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 381/476
+
+运行测试: libtst_qtemporarydir.so (arm64-v8a)
+路径: tests/qtbase/qtemporarydir/libtst_qtemporarydir.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 382/476
+
+运行测试: libtst_qtemporaryfile.so (arm64-v8a)
+路径: tests/qtbase/qtemporaryfile/libtst_qtemporaryfile.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 383/476
+
+运行测试: libtst_qtendian.so (arm64-v8a)
+路径: tests/qtbase/qtendian/libtst_qtendian.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 384/476
+
+运行测试: libtst_qtextblock.so (arm64-v8a)
+路径: tests/qtbase/qtextblock/libtst_qtextblock.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 385/476
+
+运行测试: libtst_qtextboundaryfinder.so (arm64-v8a)
+路径: tests/qtbase/qtextboundaryfinder/libtst_qtextboundaryfinder.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 386/476
+
+运行测试: libtst_qtextbrowser.so (arm64-v8a)
+路径: tests/qtbase/qtextbrowser/libtst_qtextbrowser.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 387/476
+
+运行测试: libtst_qtextcodec.so (arm64-v8a)
+路径: tests/qtbase/qtextcodec/libtst_qtextcodec.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 388/476
+
+运行测试: libtst_qtextcursor.so (arm64-v8a)
+路径: tests/qtbase/qtextcursor/libtst_qtextcursor.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 389/476
+
+运行测试: libtst_qtextdocument.so (arm64-v8a)
+路径: tests/qtbase/qtextdocument/libtst_qtextdocument.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 390/476
+
+运行测试: libtst_qtextdocumentfragment.so (arm64-v8a)
+路径: tests/qtbase/qtextdocumentfragment/libtst_qtextdocumentfragment.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 391/476
+
+运行测试: libtst_qtextdocumentlayout.so (arm64-v8a)
+路径: tests/qtbase/qtextdocumentlayout/libtst_qtextdocumentlayout.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 392/476
+
+运行测试: libtst_qtextformat.so (arm64-v8a)
+路径: tests/qtbase/qtextformat/libtst_qtextformat.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 393/476
+
+运行测试: libtst_qtextlist.so (arm64-v8a)
+路径: tests/qtbase/qtextlist/libtst_qtextlist.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 394/476
+
+运行测试: libtst_qtextmarkdownimporter.so (arm64-v8a)
+路径: tests/qtbase/qtextmarkdownimporter/libtst_qtextmarkdownimporter.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 395/476
+
+运行测试: libtst_qtextobject.so (arm64-v8a)
+路径: tests/qtbase/qtextobject/libtst_qtextobject.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 396/476
+
+运行测试: libtst_qtextscriptengine.so (arm64-v8a)
+路径: tests/qtbase/qtextscriptengine/libtst_qtextscriptengine.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 397/476
+
+运行测试: libtst_qtexttable.so (arm64-v8a)
+路径: tests/qtbase/qtexttable/libtst_qtexttable.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 398/476
+
+运行测试: libtst_qtexturefilereader.so (arm64-v8a)
+路径: tests/qtbase/qtexturefilereader/libtst_qtexturefilereader.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 399/476
+
+运行测试: libtst_qthread.so (arm64-v8a)
+路径: tests/qtbase/qthread/libtst_qthread.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206155229
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206155229
+
+============================================================
+进度: 400/476
+
+运行测试: libtst_qthreadonce.so (arm64-v8a)
+路径: tests/qtbase/qthreadonce/libtst_qthreadonce.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 401/476
+
+运行测试: libtst_qthreadpool.so (arm64-v8a)
+路径: tests/qtbase/qthreadpool/libtst_qthreadpool.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 402/476
+
+运行测试: libtst_qtime.so (arm64-v8a)
+路径: tests/qtbase/qtime/libtst_qtime.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 403/476
+
+运行测试: libtst_qtimeline.so (arm64-v8a)
+路径: tests/qtbase/qtimeline/libtst_qtimeline.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 404/476
+
+运行测试: libtst_qtimer.so (arm64-v8a)
+路径: tests/qtbase/qtimer/libtst_qtimer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 405/476
+
+运行测试: libtst_qtimezone.so (arm64-v8a)
+路径: tests/qtbase/qtimezone/libtst_qtimezone.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 406/476
+
+运行测试: libtst_qtokenautomaton.so (arm64-v8a)
+路径: tests/qtbase/qtokenautomaton/libtst_qtokenautomaton.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 407/476
+
+运行测试: libtst_qtoolbox.so (arm64-v8a)
+路径: tests/qtbase/qtoolbox/libtst_qtoolbox.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 408/476
+
+运行测试: libtst_qtoolbutton.so (arm64-v8a)
+路径: tests/qtbase/qtoolbutton/libtst_qtoolbutton.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 409/476
+
+运行测试: libtst_qtooltip.so (arm64-v8a)
+路径: tests/qtbase/qtooltip/libtst_qtooltip.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒).... 完成
+
+============================================================
+进度: 410/476
+
+运行测试: libtst_qtouchevent.so (arm64-v8a)
+路径: tests/qtbase/qtouchevent/libtst_qtouchevent.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206155309
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206155309
+
+============================================================
+进度: 411/476
+
+运行测试: libtst_qtransform.so (arm64-v8a)
+路径: tests/qtbase/qtransform/libtst_qtransform.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 412/476
+
+运行测试: libtst_qtranslator.so (arm64-v8a)
+路径: tests/qtbase/qtranslator/libtst_qtranslator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 413/476
+
+运行测试: libtst_qtransposeproxymodel.so (arm64-v8a)
+路径: tests/qtbase/qtransposeproxymodel/libtst_qtransposeproxymodel.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 414/476
+
+运行测试: libtst_qtreeview.so (arm64-v8a)
+路径: tests/qtbase/qtreeview/libtst_qtreeview.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 415/476
+
+运行测试: libtst_qtreewidget.so (arm64-v8a)
+路径: tests/qtbase/qtreewidget/libtst_qtreewidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 416/476
+
+运行测试: libtst_qtreewidgetitemiterator.so (arm64-v8a)
+路径: tests/qtbase/qtreewidgetitemiterator/libtst_qtreewidgetitemiterator.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 417/476
+
+运行测试: libtst_qatomicinteger_quintptr.so (arm64-v8a)
+路径: tests/qtbase/quintptr/libtst_qatomicinteger_quintptr.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 418/476
+
+运行测试: libtst_qatomicinteger_qulonglong.so (arm64-v8a)
+路径: tests/qtbase/qulonglong/libtst_qatomicinteger_qulonglong.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 419/476
+
+运行测试: libtst_qundogroup.so (arm64-v8a)
+路径: tests/qtbase/qundogroup/libtst_qundogroup.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 420/476
+
+运行测试: libtst_qundostack.so (arm64-v8a)
+路径: tests/qtbase/qundostack/libtst_qundostack.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 421/476
+
+运行测试: libtst_qurl.so (arm64-v8a)
+路径: tests/qtbase/qurl/libtst_qurl.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 422/476
+
+运行测试: libtst_qurlquery.so (arm64-v8a)
+路径: tests/qtbase/qurlquery/libtst_qurlquery.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 423/476
+
+运行测试: libtst_qvariant.so (arm64-v8a)
+路径: tests/qtbase/qvariant/libtst_qvariant.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 424/476
+
+运行测试: libtst_qvariantanimation.so (arm64-v8a)
+路径: tests/qtbase/qvariantanimation/libtst_qvariantanimation.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 425/476
+
+运行测试: libtst_qvarlengtharray.so (arm64-v8a)
+路径: tests/qtbase/qvarlengtharray/libtst_qvarlengtharray.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 426/476
+
+运行测试: libtst_qvector.so (arm64-v8a)
+路径: tests/qtbase/qvector/libtst_qvector.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 427/476
+
+运行测试: libtst_qvectornd.so (arm64-v8a)
+路径: tests/qtbase/qvectornd/libtst_qvectornd.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 428/476
+
+运行测试: libtst_qvector_strictiterators.so (arm64-v8a)
+路径: tests/qtbase/qvector_strictiterators/libtst_qvector_strictiterators.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)..... 完成
+
+============================================================
+进度: 429/476
+
+运行测试: libtst_qversionnumber.so (arm64-v8a)
+路径: tests/qtbase/qversionnumber/libtst_qversionnumber.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 430/476
+
+运行测试: libtst_qvulkan.so (arm64-v8a)
+路径: tests/qtbase/qvulkan/libtst_qvulkan.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 431/476
+
+运行测试: libtst_qwaitcondition.so (arm64-v8a)
+路径: tests/qtbase/qwaitcondition/libtst_qwaitcondition.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 432/476
+
+运行测试: libtst_qwidget.so (arm64-v8a)
+路径: tests/qtbase/qwidget/libtst_qwidget.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206155410
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206155410
+
+============================================================
+进度: 433/476
+
+运行测试: libtst_qwidgetaction.so (arm64-v8a)
+路径: tests/qtbase/qwidgetaction/libtst_qwidgetaction.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206155411
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206155411
+
+============================================================
+进度: 434/476
+
+运行测试: libtst_qwidgetmetatype.so (arm64-v8a)
+路径: tests/qtbase/qwidgetmetatype/libtst_qwidgetmetatype.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 435/476
+
+运行测试: libtst_qwidgetsvariant.so (arm64-v8a)
+路径: tests/qtbase/qwidgetsvariant/libtst_qwidgetsvariant.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 436/476
+
+运行测试: libtst_qwidget_window.so (arm64-v8a)
+路径: tests/qtbase/qwidget_window/libtst_qwidget_window.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206155416
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206155416
+
+============================================================
+进度: 437/476
+
+运行测试: libtst_qwindow.so (arm64-v8a)
+路径: tests/qtbase/qwindow/libtst_qwindow.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 438/476
+
+运行测试: libtst_qwindowcontainer.so (arm64-v8a)
+路径: tests/qtbase/qwindowcontainer/libtst_qwindowcontainer.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+检测到 1 个新崩溃日志
+  崩溃日志: cppcrash-com.qtsig.qtest-20020154-20260206155418
+  已下载到: Faultlogger\cppcrash-com.qtsig.qtest-20020154-20260206155418
+
+============================================================
+进度: 439/476
+
+运行测试: libtst_qwizard.so (arm64-v8a)
+路径: tests/qtbase/qwizard/libtst_qwizard.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 440/476
+
+运行测试: libtst_qwmatrix.so (arm64-v8a)
+路径: tests/qtbase/qwmatrix/libtst_qwmatrix.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 441/476
+
+运行测试: libtst_qwritelocker.so (arm64-v8a)
+路径: tests/qtbase/qwritelocker/libtst_qwritelocker.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 442/476
+
+运行测试: libtst_qxml.so (arm64-v8a)
+路径: tests/qtbase/qxml/libtst_qxml.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 443/476
+
+运行测试: libtst_qxmlinputsource.so (arm64-v8a)
+路径: tests/qtbase/qxmlinputsource/libtst_qxmlinputsource.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 444/476
+
+运行测试: libtst_qxmlsimplereader.so (arm64-v8a)
+路径: tests/qtbase/qxmlsimplereader/libtst_qxmlsimplereader.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 445/476
+
+运行测试: libtst_qxmlstream.so (arm64-v8a)
+路径: tests/qtbase/qxmlstream/libtst_qxmlstream.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 446/476
+
+运行测试: libtst_q_func_info.so (arm64-v8a)
+路径: tests/qtbase/q_func_info/libtst_q_func_info.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 447/476
+
+运行测试: libtst_qatomicinteger_schar.so (arm64-v8a)
+路径: tests/qtbase/schar/libtst_qatomicinteger_schar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 448/476
+
+运行测试: libtst_qatomicinteger_short.so (arm64-v8a)
+路径: tests/qtbase/short/libtst_qatomicinteger_short.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 449/476
+
+运行测试: libtst_spdy.so (arm64-v8a)
+路径: tests/qtbase/spdy/libtst_spdy.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 450/476
+
+运行测试: libtst_qapplication.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qapplication.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 451/476
+
+运行测试: libtst_qclipboard.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qclipboard.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 452/476
+
+运行测试: libtst_qfactoryloader.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qfactoryloader.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 453/476
+
+运行测试: libtst_qfileopenevent.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qfileopenevent.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 454/476
+
+运行测试: libtst_qguivariant.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qguivariant.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 455/476
+
+运行测试: libtst_qlocale.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qlocale.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 456/476
+
+运行测试: libtst_qlocalsocket.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qlocalsocket.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 457/476
+
+运行测试: libtst_qlogging.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qlogging.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 458/476
+
+运行测试: libtst_qnetworkreply.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qnetworkreply.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 459/476
+
+运行测试: libtst_qnetworksession.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qnetworksession.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 460/476
+
+运行测试: libtst_qprocess.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qprocess.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 461/476
+
+运行测试: libtst_qtcpserver.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qtcpserver.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 462/476
+
+运行测试: libtst_qtextstream.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qtextstream.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 463/476
+
+运行测试: libtst_qthreadstorage.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qthreadstorage.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 464/476
+
+运行测试: libtst_qudpsocket.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_qudpsocket.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 465/476
+
+运行测试: libtst_quuid.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_quuid.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 466/476
+
+运行测试: libtst_selftests.so (arm64-v8a)
+路径: tests/qtbase/test/libtst_selftests.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 467/476
+
+运行测试: libtst_toolsupport.so (arm64-v8a)
+路径: tests/qtbase/toolsupport/libtst_toolsupport.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 468/476
+
+运行测试: libtst_qlibrary.so (arm64-v8a)
+路径: tests/qtbase/tst/libtst_qlibrary.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 469/476
+
+运行测试: libtst_qpluginloader.so (arm64-v8a)
+路径: tests/qtbase/tst/libtst_qpluginloader.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 470/476
+
+运行测试: libtst_qpluginloaderlib.so (arm64-v8a)
+路径: tests/qtbase/tst_qpluginloader/bin/libtst_qpluginloaderlib.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)...... 超时！
+测试运行超过 5 秒，强制终止进程...
+
+============================================================
+进度: 471/476
+
+运行测试: libtst_qatomicinteger_uchar.so (arm64-v8a)
+路径: tests/qtbase/uchar/libtst_qatomicinteger_uchar.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 472/476
+
+运行测试: libtst_qatomicinteger_uint.so (arm64-v8a)
+路径: tests/qtbase/uint/libtst_qatomicinteger_uint.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 473/476
+
+运行测试: libtst_qatomicinteger_ulong.so (arm64-v8a)
+路径: tests/qtbase/ulong/libtst_qatomicinteger_ulong.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 474/476
+
+运行测试: libtst_qatomicinteger_ushort.so (arm64-v8a)
+路径: tests/qtbase/ushort/libtst_qatomicinteger_ushort.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 475/476
+
+运行测试: libtst_utf8.so (arm64-v8a)
+路径: tests/qtbase/utf8/libtst_utf8.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+进度: 476/476
+
+运行测试: libtst_qatomicinteger_wchar_t.so (arm64-v8a)
+路径: tests/qtbase/wchar_t/libtst_qatomicinteger_wchar_t.so
+启动输出:
+start ability successfully.
+等待测试完成(超时:5秒)... 完成
+
+============================================================
+测试完成!
+总计: 476
+成功: 316
+失败: 0
+超时: 107
+崩溃: 53
+
+日志文件: logs\test_run_20260206_153045.log
+超时记录: logs\test_timeout_20260206_153045.log
+崩溃记录: logs\test_crash_20260206_153045.log
+崩溃日志目录: Faultlogger
