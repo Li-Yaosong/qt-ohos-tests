@@ -9,6 +9,7 @@ endif()
 if(OHOS)
     include(Qt5OpenHarmonySupport.cmake)
     add_library(entry SHARED main.cpp)
+    set(USE_QIMAGE_FORMATS ON)
     setup_qt_for_openharmony(entry
         Core
         Widgets
@@ -17,6 +18,41 @@ if(OHOS)
         PrintSupport
         Concurrent
         Xml
+        OpenGL
+        Sql
+        Bluetooth
+        Nfc
+        Qml
+        Quick
+        Multimedia
+        MultimediaWidgets
+        MultimediaQuick
+        Sensors
+        Charts
+        3DCore
+        3DAnimation
+        3DExtras
+        3DInput
+        3DLogic
+        3DQuick
+        3DQuickAnimation
+        3DQuickExtras
+        3DQuickInput
+        3DQuickRender
+        3DQuickScene2D
+        3DRender
+        DataVisualization
+        NetworkAuth
+        Purchasing
+        QuickControls2
+        QuickTemplates2
+        Quick3D
+        Quick3DAssetImport
+        Quick3DRender
+        Quick3DRuntimeRender
+        Quick3DUtils
+        RemoteObjects
+        Svg
         Test
     )
     target_link_libraries(entry PUBLIC libnet_connection.so )
@@ -43,4 +79,8 @@ elseif(WIN32)
         Qt5::Test
     )
 endif()
-target_link_libraries(entry PRIVATE Qt5::CorePrivate)
+target_link_libraries(entry PRIVATE
+    Qt5::CorePrivate
+    Qt5::GuiPrivate
+    Qt5::WidgetsPrivate
+)

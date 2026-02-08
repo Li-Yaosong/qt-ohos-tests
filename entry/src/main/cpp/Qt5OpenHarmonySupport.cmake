@@ -136,14 +136,22 @@ macro(setup_qt_for_openharmony TARGET_NAME)
     endif()
     find_module(modules "Quick" hasQuick)
     if(hasQuick)
-        find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS QmlWorkerScript QuickTemplates2 QuickControls2)
+        find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS QmlWorkerScript QuickTest QuickWidgets)
         target_link_libraries(${TARGET_NAME} PRIVATE 
         Qt${QT_VERSION_MAJOR}::QmlWorkerScript
-        Qt${QT_VERSION_MAJOR}::QuickTemplates2
-        Qt${QT_VERSION_MAJOR}::QuickControls2
+        Qt${QT_VERSION_MAJOR}::QuickTest
+        Qt${QT_VERSION_MAJOR}::QuickWidgets
+#        Qt${QT_VERSION_MAJOR}::QuickTemplates2
+#        Qt${QT_VERSION_MAJOR}::QuickControls2
         )
     endif()
-    
+
+    find_module(modules "3DQuickRender" hasQuick)
+        if(hasQuick)
+            target_link_libraries(${TARGET_NAME} PRIVATE
+            Qt${QT_VERSION_MAJOR}::OpenGLRendererPlugin
+            )
+        endif()
     # Get the QT_ENABLED_PRIVATE_FEATURES property of the Qt5::Gui module
     get_property(features TARGET Qt${QT_VERSION_MAJOR}::Gui PROPERTY QT_ENABLED_PRIVATE_FEATURES)
 

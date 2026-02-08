@@ -57,10 +57,15 @@ class HAPParser:
                             # 转换为Unix路径格式
                             relative_path = relative_path.replace('\\', '/')
                             
+                            # 提取模块名称（从路径中获取）
+                            path_parts = relative_path.split('/')
+                            module = path_parts[1] if len(path_parts) >= 2 and path_parts[0] == 'tests' else 'unknown'
+                            
                             self.test_libs.append({
                                 'arch': arch,
                                 'path': relative_path,
-                                'name': file
+                                'name': file,
+                                'module': module
                             })
             
             print(f"找到 {len(self.test_libs)} 个测试库")

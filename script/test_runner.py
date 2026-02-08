@@ -24,56 +24,78 @@ class TestRunner:
         self.timeout = timeout  # 单个测试的超时时间（秒）
         self.parser = HAPParser(hap_file, architectures)
         
-        # 创建logs目录
-        self.logs_dir = "logs"
+        # 日志相关属性，延迟初始化
+        self.logs_dir = None
+        self.module_log_files = {}  # 存储每个模块的日志文件路径
+        self.timeout_log_file = None
+        self.crash_log_file = None
+        self.faultlog_dir = "Faultlogger"
+        self.logs_initialized = False
+        
+        # 记录已知的崩溃日志，用于检测新增的崩溃
+        self.known_crash_logs = set()
+    
+    def _init_logs(self):
+        """初始化日志系统（仅在运行测试时调用）"""
+        if self.logs_initialized:
+            return
+        
+        # 创建logs目录和时间戳子目录
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        self.logs_dir = os.path.join("logs", timestamp)
         if not os.path.exists(self.logs_dir):
             os.makedirs(self.logs_dir)
         
         # 创建Faultlogger目录
-        self.faultlog_dir = "Faultlogger"
         if not os.path.exists(self.faultlog_dir):
             os.makedirs(self.faultlog_dir)
         
-        # 初始化日志
-        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        self.log_file = os.path.join(self.logs_dir, f"test_run_{timestamp}.log")
-        self.timeout_log_file = os.path.join(self.logs_dir, f"test_timeout_{timestamp}.log")
-        self.crash_log_file = os.path.join(self.logs_dir, f"test_crash_{timestamp}.log")
+        # 初始化汇总日志文件路径
+        self.timeout_log_file = os.path.join(self.logs_dir, "test_timeout.log")
+        self.crash_log_file = os.path.join(self.logs_dir, "test_crash.log")
         
-        # 记录已知的崩溃日志，用于检测新增的崩溃
-        self.known_crash_logs = set()
+        self.logs_initialized = True
+    
+    def _get_module_log_file(self, module):
+        """获取指定模块的日志文件路径，如果不存在则创建"""
+        if module not in self.module_log_files:
+            log_file = os.path.join(self.logs_dir, f"test_run_{module}.log")
+            self.module_log_files[module] = log_file
+            
+            # 创建日志文件并写入头部
+            with open(log_file, 'w', encoding='utf-8') as f:
+                f.write(f"模块 {module} 测试运行日志\n")
+                f.write(f"开始时间: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
+                f.write(f"HAP文件: {self.hap_file}\n")
+                f.write(f"包名: {self.package_name}\n")
+                f.write(f"超时设置: {self.timeout}秒\n")
+                f.write("=" * 80 + "\n\n")
         
-        self._init_log_file()
+        return self.module_log_files[module]
     
-    def _init_log_file(self):
-        """初始化日志文件"""
-        with open(self.log_file, 'w', encoding='utf-8') as f:
-            f.write(f"测试运行日志\n")
-            f.write(f"开始时间: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
-            f.write(f"HAP文件: {self.hap_file}\n")
-            f.write(f"包名: {self.package_name}\n")
-            f.write(f"超时设置: {self.timeout}秒\n")
-            f.write("=" * 80 + "\n\n")
-    
-    def _log(self, message):
+    def _log(self, message, module=None):
         """同时输出到控制台和日志文件"""
         print(message)
-        with open(self.log_file, 'a', encoding='utf-8') as f:
-            f.write(message + "\n")
+        if self.logs_initialized and module:
+            log_file = self._get_module_log_file(module)
+            with open(log_file, 'a', encoding='utf-8') as f:
+                f.write(message + '\n')
     
     def _log_timeout(self, test_lib):
         """记录超时的测试用例"""
-        with open(self.timeout_log_file, 'a', encoding='utf-8') as f:
-            timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
-            f.write(f"[{timestamp}] {test_lib['arch']} - {test_lib['path']}\n")
+        if self.logs_initialized and self.timeout_log_file:
+            with open(self.timeout_log_file, 'a', encoding='utf-8') as f:
+                timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+                f.write(f"[{timestamp}] {test_lib['arch']} - {test_lib['path']}\n")
     
     def _log_crash(self, test_lib, crash_info):
         """记录崩溃的测试用例"""
-        with open(self.crash_log_file, 'a', encoding='utf-8') as f:
-            timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
-            f.write(f"[{timestamp}] {test_lib['arch']} - {test_lib['path']}\n")
-            f.write(f"崩溃信息: {crash_info}\n")
-            f.write("-" * 80 + "\n")
+        if self.logs_initialized and self.crash_log_file:
+            with open(self.crash_log_file, 'a', encoding='utf-8') as f:
+                timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+                f.write(f"[{timestamp}] {test_lib['arch']} - {test_lib['path']}\n")
+                f.write(f"崩溃信息: {crash_info}\n")
+                f.write("-" * 80 + "\n")
     
     def _parse_crash_logs(self, fault_log_output):
         """解析崩溃日志列表，返回崩溃日志文件名列表"""
@@ -99,6 +121,7 @@ class TestRunner:
     
     def _check_and_handle_crash(self, device_id, test_lib):
         """检查并处理崩溃日志"""
+        module = test_lib.get('module', 'unknown')
         # 获取当前崩溃日志列表
         fault_output = HDCHelper.get_fault_logs(device_id)
         if not fault_output:
@@ -111,19 +134,19 @@ class TestRunner:
         new_crashes = [log for log in current_crash_logs if log not in self.known_crash_logs]
         
         if new_crashes:
-            self._log(f"检测到 {len(new_crashes)} 个新崩溃日志")
+            self._log(f"检测到 {len(new_crashes)} 个新崩溃日志", module)
             
             for crash_log in new_crashes:
                 # 记录崩溃信息
                 self._log_crash(test_lib, crash_log)
-                self._log(f"  崩溃日志: {crash_log}")
+                self._log(f"  崩溃日志: {crash_log}", module)
                 
                 # 下载崩溃日志文件
                 try:
                     HDCHelper.download_fault_log(device_id, crash_log, self.faultlog_dir)
-                    self._log(f"  已下载到: {os.path.join(self.faultlog_dir, crash_log)}")
+                    self._log(f"  已下载到: {os.path.join(self.faultlog_dir, crash_log)}", module)
                 except Exception as e:
-                    self._log(f"  下载失败: {e}")
+                    self._log(f"  下载失败: {e}", module)
                 
                 # 添加到已知崩溃日志集合
                 self.known_crash_logs.add(crash_log)
@@ -137,9 +160,10 @@ class TestRunner:
         lib_path = test_lib['path']
         lib_name = test_lib['name']
         arch = test_lib['arch']
+        module = test_lib.get('module', 'unknown')
         
-        self._log(f"\n运行测试: {lib_name} ({arch})")
-        self._log(f"路径: {lib_path}")
+        self._log(f"\n运行测试: {lib_name} ({arch})", module)
+        self._log(f"路径: {lib_path}", module)
         
         # 启动测试
         output = HDCHelper.start_ability(
@@ -150,13 +174,14 @@ class TestRunner:
         )
         
         if output:
-            self._log("启动输出:")
-            self._log(output)
+            self._log("启动输出:", module)
+            self._log(output, module)
         
         # 等待测试完成
         status_msg = f"等待测试完成(超时:{self.timeout}秒)..."
         print(status_msg, end='', flush=True)
-        with open(self.log_file, 'a', encoding='utf-8') as f:
+        log_file = self._get_module_log_file(module)
+        with open(log_file, 'a', encoding='utf-8') as f:
             f.write(status_msg)
         
         process_pattern = self.package_name.replace('.', r'\.')
@@ -172,12 +197,14 @@ class TestRunner:
             if not HDCHelper.check_process_running(device_id, process_pattern):
                 msg = " 完成"
                 print(msg)
-                with open(self.log_file, 'a', encoding='utf-8') as f:
+                log_file = self._get_module_log_file(module)
+                with open(log_file, 'a', encoding='utf-8') as f:
                     f.write(msg + "\n")
                 test_result = "success"
                 break
             print(".", end='', flush=True)
-            with open(self.log_file, 'a', encoding='utf-8') as f:
+            log_file = self._get_module_log_file(module)
+            with open(log_file, 'a', encoding='utf-8') as f:
                 f.write(".")
             time.sleep(2)
             wait_count += 2
@@ -188,7 +215,8 @@ class TestRunner:
             msg2 = f"测试运行超过 {self.timeout} 秒，强制终止进程..."
             print(msg1)
             print(msg2)
-            with open(self.log_file, 'a', encoding='utf-8') as f:
+            log_file = self._get_module_log_file(test_lib.get('module', 'unknown'))
+            with open(log_file, 'a', encoding='utf-8') as f:
                 f.write(msg1 + "\n")
                 f.write(msg2 + "\n")
             
@@ -209,23 +237,23 @@ class TestRunner:
     
     def run_all_tests(self, device_id, filter_arch=None, filter_pattern=None, filter_module=None):
         """运行所有测试"""
-        self._log(f"\n开始运行测试...")
+        print(f"\n开始运行测试...")
         
         # 过滤测试库
         tests_to_run = self.parser.filter_test_libs(filter_arch, filter_pattern, filter_module)
         
         if filter_arch:
-            self._log(f"过滤架构: {filter_arch}")
+            print(f"过滤架构: {filter_arch}")
         if filter_module:
-            self._log(f"过滤模块: {filter_module}")
+            print(f"过滤模块: {filter_module}")
         if filter_pattern:
-            self._log(f"过滤模式: {filter_pattern}")
+            print(f"过滤模式: {filter_pattern}")
         
         if not tests_to_run:
-            self._log("没有找到符合条件的测试库")
+            print("没有找到符合条件的测试库")
             return
         
-        self._log(f"将运行 {len(tests_to_run)} 个测试")
+        print(f"将运行 {len(tests_to_run)} 个测试")
         
         # 运行测试
         success_count = 0
@@ -234,8 +262,9 @@ class TestRunner:
         crash_count = 0
         
         for i, test_lib in enumerate(tests_to_run, 1):
-            self._log(f"\n{'=' * 60}")
-            self._log(f"进度: {i}/{len(tests_to_run)}")
+            module = test_lib.get('module', 'unknown')
+            self._log(f"\n{'=' * 60}", module)
+            self._log(f"进度: {i}/{len(tests_to_run)}", module)
             
             result = self.run_test_lib(device_id, test_lib)
             
@@ -248,20 +277,32 @@ class TestRunner:
             else:
                 fail_count += 1
         
-        # 显示统计
-        self._log(f"\n{'=' * 60}")
-        self._log(f"测试完成!")
-        self._log(f"总计: {len(tests_to_run)}")
-        self._log(f"成功: {success_count}")
-        self._log(f"失败: {fail_count}")
-        self._log(f"超时: {timeout_count}")
-        self._log(f"崩溃: {crash_count}")
-        self._log(f"\n日志文件: {self.log_file}")
+        # 显示统计信息到控制台（不写入各模块日志）
+        print(f"\n{'=' * 60}")
+        print(f"测试完成!")
+        print(f"总计: {len(tests_to_run)}")
+        print(f"成功: {success_count}")
+        print(f"失败: {fail_count}")
+        print(f"超时: {timeout_count}")
+        print(f"崩溃: {crash_count}")
+        
+        # 将统计信息写入每个模块的日志文件
+        for module, log_file in self.module_log_files.items():
+            with open(log_file, 'a', encoding='utf-8') as f:
+                f.write(f"\n{'=' * 60}\n")
+                f.write(f"模块 {module} 测试完成!\n")
+        
+        # 打印日志文件位置
+        print(f"\n日志目录: {self.logs_dir}")
+        if self.module_log_files:
+            print("模块日志文件:")
+            for module, log_file in sorted(self.module_log_files.items()):
+                print(f"  {module}: {log_file}")
         if timeout_count > 0:
-            self._log(f"超时记录: {self.timeout_log_file}")
+            print(f"超时记录: {self.timeout_log_file}")
         if crash_count > 0:
-            self._log(f"崩溃记录: {self.crash_log_file}")
-            self._log(f"崩溃日志目录: {self.faultlog_dir}")
+            print(f"崩溃记录: {self.crash_log_file}")
+            print(f"崩溃日志目录: {self.faultlog_dir}")
     
     def list_modules(self):
         """列出所有可用的Qt模块"""
@@ -355,6 +396,9 @@ class TestRunner:
             return False
         
         self.device_id = device_id
+        
+        # 初始化日志系统（仅在真正运行测试时创建）
+        self._init_logs()
         
         # 获取初始的崩溃日志列表（用于后续对比）
         initial_fault_output = HDCHelper.get_fault_logs(device_id)

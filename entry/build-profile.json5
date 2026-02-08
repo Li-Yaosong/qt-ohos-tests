@@ -16,10 +16,9 @@
       "filter": {
         "enableOverride": true,
       },
-
       "debugSymbol": {
-        "strip": true,
-        "exclude": []
+        "strip": false,
+        "exclude": ["*"]
       }
     }
   },
