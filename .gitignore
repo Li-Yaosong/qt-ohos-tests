@@ -10,3 +10,7 @@
 /.clang-tidy
 **/.test
 /.appanalyzer
+/entry/src/main/resources/resfile
+*.pyc
+*oh-package-lock.json5
+*CMakeLists.txt.user
