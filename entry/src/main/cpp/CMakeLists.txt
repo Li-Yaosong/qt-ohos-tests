@@ -24,6 +24,9 @@ if(OHOS)
         Nfc
         Qml
         Quick
+        QuickParticles
+        QuickShapes
+        Bodymovin
         Multimedia
         MultimediaWidgets
         MultimediaQuick
@@ -53,12 +56,18 @@ if(OHOS)
         Quick3DUtils
         RemoteObjects
         Svg
+        DocGallery
+        Feedback
+        Scxml
+        TextToSpeech
+        WebChannel
+        XmlPatterns
         Test
     )
     target_link_libraries(entry PUBLIC libnet_connection.so )
     add_library(plugins_platforms_qopenharmony SHARED napi_init.cpp)
     target_link_libraries(plugins_platforms_qopenharmony PUBLIC libace_napi.z.so )
-elseif(WIN32)
+else()
     set(CMAKE_AUTOUIC ON)
     set(CMAKE_AUTOMOC ON)
     set(CMAKE_AUTORCC ON)

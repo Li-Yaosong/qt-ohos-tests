@@ -14,3 +14,5 @@
 *.pyc
 *oh-package-lock.json5
 *CMakeLists.txt.user
+*.DS_Store
+/certificate/material

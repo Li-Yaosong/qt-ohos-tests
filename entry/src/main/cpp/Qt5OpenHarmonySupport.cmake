@@ -147,9 +147,31 @@ macro(setup_qt_for_openharmony TARGET_NAME)
     endif()
 
     find_module(modules "3DQuickRender" hasQuick)
-        if(hasQuick)
+    if(hasQuick)
+        target_link_libraries(${TARGET_NAME} PRIVATE
+        Qt${QT_VERSION_MAJOR}::OpenGLRendererPlugin
+        )
+    endif()
+
+    find_module(modules "Sensors" hasSensors)
+    if(hasSensors)
+        target_link_libraries(${TARGET_NAME} PRIVATE
+        Qt${QT_VERSION_MAJOR}::genericSensorPlugin
+        Qt${QT_VERSION_MAJOR}::OPenHarmonySensorPlugin
+        Qt${QT_VERSION_MAJOR}::QCounterGesturePlugin
+        Qt${QT_VERSION_MAJOR}::QShakeSensorGesturePlugin
+        Qt${QT_VERSION_MAJOR}::QtSensorGesturePlugin
+        )
+    endif()
+
+    find_module(modules "TextToSpeech" hasTextToSpeech)
+        if(hasTextToSpeech)
             target_link_libraries(${TARGET_NAME} PRIVATE
-            Qt${QT_VERSION_MAJOR}::OpenGLRendererPlugin
+            Qt${QT_VERSION_MAJOR}::genericSensorPlugin
+            Qt${QT_VERSION_MAJOR}::OPenHarmonySensorPlugin
+            Qt${QT_VERSION_MAJOR}::QCounterGesturePlugin
+            Qt${QT_VERSION_MAJOR}::QShakeSensorGesturePlugin
+            Qt${QT_VERSION_MAJOR}::QtSensorGesturePlugin
             )
         endif()
     # Get the QT_ENABLED_PRIVATE_FEATURES property of the Qt5::Gui module

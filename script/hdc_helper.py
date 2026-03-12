@@ -162,3 +162,31 @@ class HDCHelper:
         local_path = os.path.join(local_dir, filename)
         cmd = f'hdc -t {device_id} file recv {remote_path} {local_path}'
         return HDCHelper.run_command(cmd, check=False)
+    
+    @staticmethod
+    def download_test_reports(device_id, remote_path, local_dir):
+        """下载测试结果报告
+        
+        Args:
+            device_id: 设备ID
+            remote_path: 设备上的测试报告路径
+            local_dir: 本地保存目录
+            
+        Returns:
+            True if successful, False otherwise
+        """
+        # 确保本地目录存在
+        if not os.path.exists(local_dir):
+            os.makedirs(local_dir)
+        
+        # 使用hdc file recv下载目录
+        cmd = f'hdc -t {device_id} file recv {remote_path} {local_dir}'
+        result = HDCHelper.run_command(cmd, check=False)
+        
+        # 检查是否成功
+        if result is not None:
+            # 检查本地目录是否有文件
+            if os.path.exists(local_dir) and os.listdir(local_dir):
+                return True
+        
+        return False

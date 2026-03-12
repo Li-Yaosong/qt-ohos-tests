@@ -30,6 +30,7 @@ class TestRunner:
         self.timeout_log_file = None
         self.crash_log_file = None
         self.faultlog_dir = "Faultlogger"
+        self.report_dir = "report"  # 测试报告目录
         self.logs_initialized = False
         
         # 记录已知的崩溃日志，用于检测新增的崩溃
@@ -49,6 +50,10 @@ class TestRunner:
         # 创建Faultlogger目录
         if not os.path.exists(self.faultlog_dir):
             os.makedirs(self.faultlog_dir)
+        
+        # 创建report目录
+        if not os.path.exists(self.report_dir):
+            os.makedirs(self.report_dir)
         
         # 初始化汇总日志文件路径
         self.timeout_log_file = os.path.join(self.logs_dir, "test_timeout.log")
@@ -154,6 +159,37 @@ class TestRunner:
             return True
         
         return False
+    
+    def _download_test_reports(self, device_id):
+        """从设备下载测试结果报告"""
+        remote_path = f'/data/app/el2/100/base/{self.package_name}/files/tests'
+        
+        self._log_to_all_modules(f"\n正在下载测试结果报告...")
+        self._log_to_all_modules(f"从设备路径: {remote_path}")
+        self._log_to_all_modules(f"到本地目录: {self.report_dir}")
+        
+        try:
+            # 使用HDCHelper下载测试报告
+            result = HDCHelper.download_test_reports(device_id, remote_path, self.report_dir)
+            
+            if result:
+                self._log_to_all_modules(f"测试报告下载成功!")
+                self._log_to_all_modules(f"报告位置: {os.path.abspath(self.report_dir)}")
+                return True
+            else:
+                self._log_to_all_modules(f"测试报告下载失败或报告不存在")
+                return False
+        except Exception as e:
+            self._log_to_all_modules(f"下载测试报告时出错: {e}")
+            return False
+    
+    def _log_to_all_modules(self, message):
+        """将消息同时输出到控制台和所有模块日志文件"""
+        print(message)
+        if self.logs_initialized:
+            for log_file in self.module_log_files.values():
+                with open(log_file, 'a', encoding='utf-8') as f:
+                    f.write(message + '\n')
     
     def run_test_lib(self, device_id, test_lib):
         """运行单个测试库"""
@@ -303,6 +339,9 @@ class TestRunner:
         if crash_count > 0:
             print(f"崩溃记录: {self.crash_log_file}")
             print(f"崩溃日志目录: {self.faultlog_dir}")
+        
+        # 下载测试结果报告
+        self._download_test_reports(device_id)
     
     def list_modules(self):
         """列出所有可用的Qt模块"""

@@ -41,7 +41,18 @@
       },
       {
         "name": "ohos.permission.GET_NETWORK_INFO"
-      }
+      },
+      {
+        "name": "ohos.permission.ACCESS_BLUETOOTH",
+        "reason": "$string:module_desc",
+        "usedScene": {}
+      },
+      {
+        "name": "ohos.permission.USE_BLUETOOTH",
+      },
+      {
+        "name": "ohos.permission.DISCOVER_BLUETOOTH",
+      },
     ]
   }
 }

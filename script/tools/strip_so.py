@@ -17,6 +17,7 @@ from pathlib import Path
 #   Windows: r"C:\Program Files\LLVM\bin\llvm-strip.exe"
 #   Linux/Mac: "/usr/local/bin/llvm-strip"
 LLVM_STRIP_PATH = r"D:\Huawei\DevEcoStudio\sdk\default\openharmony\native\llvm\bin\llvm-strip.exe"  # 默认使用PATH中的llvm-strip
+LLVM_STRIP_PATH = "/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/native/llvm/bin/llvm-strip"
 # ==================
 
 def find_so_files(root_dir):

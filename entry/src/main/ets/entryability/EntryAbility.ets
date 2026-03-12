@@ -37,6 +37,7 @@ export default class EntryAbility extends UIAbility {
     this.outReportFileParam = appContext.filesDir + '/'+ fileName +'.xml,xml'
     let dirPath = Utils.getDirFromFilePath(this.outReportFileParam);
     Utils.createDirIfNotExist(dirPath);
+    Utils.requestBluetoothPermissionsSync(this);
     super.onCreate(want, launchParam)
   }
 

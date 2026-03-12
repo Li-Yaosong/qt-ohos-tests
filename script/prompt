@@ -47,3 +47,8 @@ jscrash-com.qtsig.planets-20020150-20251114151150
 你只需要获取当前测试相关的崩溃日志，单个测试执行完成后获取一次崩溃日志列表，判断是否有当前测试的崩溃日志生成，如果有则记录到test_crash_年月日_时分秒.log日志文件中，日志内容包括测试库路径和崩溃信息。
 并且使用hdc file recv /data/log/faultlog/faultlogger/{filename} {path} 命令将崩溃日志文件下载到本地Faultlogger目录下，方便后续分析。
 请帮我完善这个功能。
+
+
+再新增一个功能，测试执行完成后从设备上获取测试结果报告
+使用命令例如 hdc file recv /data/app/el2/100/base/com.qtsig.qtest/files/tests ./report
+将测试结果报告下载到本地report目录下，方便后续分析。请帮我完善这个功能。
